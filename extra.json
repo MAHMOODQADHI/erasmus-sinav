@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-11-11",
+ "version": 3,
+ "updated": "2026-11-14",
  "t_cw": [
   {
    "q": "Complete the word:\nThe new policy will aff___ all first-year students.",
@@ -99,6 +99,66 @@
     "ysis",
     "yst",
     "ytical"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe professor asked us to summ___ the article in two hundred words.",
+   "o": [
+    "arize",
+    "ary",
+    "er",
+    "it"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nTurning off your phone can improve your concen___ while studying.",
+   "o": [
+    "tration",
+    "trate",
+    "trated",
+    "tric"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe old town is popular with tour___ from all over the world.",
+   "o": [
+    "ists",
+    "ism",
+    "ed",
+    "nament"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe two experiments produced simi___ results.",
+   "o": [
+    "lar",
+    "larity",
+    "larly",
+    "le"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nStudents who live off campus often have to comm___ by bus every day.",
+   "o": [
+    "ute",
+    "on",
+    "ent",
+    "and"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe scholarship covers tuition fees and accommod___.",
+   "o": [
+    "ation",
+    "ate",
+    "ating",
+    "ated"
    ],
    "tk": "complete"
   }
@@ -213,6 +273,72 @@
     "You're welcome to it."
    ],
    "fk": "invitation"
+  },
+  {
+   "audio": "Do you want me to help you carry those boxes upstairs?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "That would be great, thanks.",
+    "Yes, they are boxes.",
+    "I carried them last week.",
+    "No, you're welcome."
+   ],
+   "fk": "offer"
+  },
+  {
+   "audio": "Thanks so much for lending me your lecture notes.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "No problem. I hope they were useful.",
+    "Sorry about that.",
+    "Yes, I lent them.",
+    "Congratulations!"
+   ],
+   "fk": "thanks"
+  },
+  {
+   "audio": "I just heard that I didn't get the internship I applied for.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Oh, that's disappointing. There will be other chances.",
+    "Well done! When do you start?",
+    "I applied for it too.",
+    "That's great news."
+   ],
+   "fk": "sympathy"
+  },
+  {
+   "audio": "What should I do if I fall behind with my reading?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Try making a weekly plan and ask your tutor for help.",
+    "I read it yesterday.",
+    "Behind the library.",
+    "Yes, you should."
+   ],
+   "fk": "advice"
+  },
+  {
+   "audio": "What did you think of the guest speaker this morning?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "I found her talk really inspiring.",
+    "She spoke at ten.",
+    "I'm speaking tomorrow.",
+    "I think so too."
+   ],
+   "fk": "opinion"
+  },
+  {
+   "audio": "Hello, could I speak to Doctor Aksoy, please?",
+   "q": "You will hear a request. Choose the best response.",
+   "o": [
+    "I'm afraid she's in a meeting. Can I take a message?",
+    "Yes, you can speak English.",
+    "She's a doctor.",
+    "Speaking of Doctor Aksoy, she's nice."
+   ],
+   "fk": "phone"
   }
  ],
  "t_build": [
@@ -285,6 +411,46 @@
     "enough not big for"
    ],
    "rk": "too_enough"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"If we had left earlier, we ___ the train.\"",
+   "o": [
+    "would not have missed",
+    "would not missed have",
+    "not would have missed",
+    "would have missed not"
+   ],
+   "rk": "cond3"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"I need to ___ before the interview.\"",
+   "o": [
+    "get my hair cut",
+    "get cut my hair",
+    "my hair get cut",
+    "get hair my cut"
+   ],
+   "rk": "causative"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"She asked me ___.\"",
+   "o": [
+    "where I had parked my car",
+    "where had I parked my car",
+    "where I my car had parked",
+    "had where I parked my car"
+   ],
+   "rk": "reported_q"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"It was ___ that we stayed inside all day.\"",
+   "o": [
+    "such a cold day",
+    "so a cold day",
+    "a such cold day",
+    "such cold a day"
+   ],
+   "rk": "so_such"
   }
  ],
  "t_daily": [
@@ -382,6 +548,60 @@
      ],
      "infer",
      "Beginners are very welcome!"
+    ]
+   ]
+  },
+  {
+   "t": "Notice: campus bike repair day",
+   "x": [
+    "Campus Bike Repair Day – Saturday 5 December. Is your bicycle making strange noises, or do your brakes need attention? The Green Campus Society is holding a free Bike Repair Day on Saturday 5 December from 10 a.m. to 3 p.m. in the car park behind the Engineering Building.",
+    "Volunteer mechanics will check your tyres, brakes and lights and carry out small repairs at no cost. Replacement parts, such as new brake pads or inner tubes, are available at cost price. If your bike needs major work, we will recommend a local shop that offers students a 10% discount.",
+    "You can also join a short workshop at 1 p.m. to learn how to fix a flat tyre yourself. Places in the workshop are limited to 15, so please sign up at the Students' Union reception by Thursday 3 December."
+   ],
+   "q": [
+    [
+     "What is the main purpose of the notice?",
+     [
+      "To advertise a free bicycle repair event",
+      "To sell second-hand bicycles",
+      "To announce new parking rules",
+      "To recruit volunteer mechanics"
+     ],
+     "purpose",
+     ""
+    ],
+    [
+     "What do students have to pay for at the event?",
+     [
+      "Replacement parts",
+      "Checking their brakes",
+      "Small repairs",
+      "The 1 p.m. workshop"
+     ],
+     "detail",
+     "Replacement parts, such as new brake pads or inner tubes, are available at cost price."
+    ],
+    [
+     "What will happen if a bike needs major work?",
+     [
+      "The owner will be sent to a local shop that gives a discount.",
+      "The volunteers will repair it the following week.",
+      "The owner will receive a new bike.",
+      "The bike will be repaired for free."
+     ],
+     "detail",
+     "If your bike needs major work, we will recommend a local shop that offers students a 10% discount."
+    ],
+    [
+     "What can be inferred about the workshop?",
+     [
+      "Not everyone who wants to join may get a place.",
+      "It lasts the whole day.",
+      "Only experienced cyclists can attend.",
+      "It takes place on Thursday."
+     ],
+     "infer",
+     "Places in the workshop are limited to 15"
     ]
    ]
   }
@@ -516,6 +736,71 @@
      "His experiments showed that bees which watched a dance were able to fly directly to food they had never visited before."
     ]
    ]
+  },
+  {
+   "t": "How Camels Survive in the Desert",
+   "x": [
+    "Camels are famous for their ability to live in hot, dry deserts where few other large animals can survive. Many people believe that a camel's hump is full of water, but this is a common mistake. The hump actually stores fat. When food is scarce, the camel can break down this fat for energy, which allows it to travel long distances without eating. Storing fat in one place, rather than all over the body, may also help the animal lose heat more easily.",
+    "Camels are also remarkably good at managing water. They can go for many days without drinking, and when they finally reach water, they can drink a very large amount in just a few minutes. In addition, a camel's body temperature can rise by several degrees during the hot day and fall again at night. Because the animal does not have to keep its temperature constant, it sweats less and therefore saves precious water.",
+    "Finally, camels have several physical features that protect them from their environment. Long double rows of eyelashes keep sand out of their eyes, and they can close their nostrils during sandstorms. Their wide, padded feet spread their weight, which stops them from sinking into soft sand. Together, these adaptations explain why camels have been used for transport across deserts for thousands of years."
+   ],
+   "q": [
+    [
+     "What is the passage mainly about?",
+     [
+      "How camels are adapted to life in the desert",
+      "Why camels are no longer used for transport",
+      "How deserts are formed",
+      "Where wild camels live today"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "According to paragraph 1, what does a camel's hump store?",
+     [
+      "Fat",
+      "Water",
+      "Sand",
+      "Blood"
+     ],
+     "detail",
+     "The hump actually stores fat."
+    ],
+    [
+     "The word \"scarce\" in paragraph 1 is closest in meaning to:",
+     [
+      "hard to find",
+      "very heavy",
+      "easy to digest",
+      "freshly cooked"
+     ],
+     "vocab",
+     "When food is scarce, the camel can break down this fat for energy"
+    ],
+    [
+     "Why does a camel sweat less than it otherwise would?",
+     [
+      "Its body temperature is allowed to change during the day.",
+      "It drinks water every few hours.",
+      "Its hump keeps it cool at night.",
+      "It only travels after sunset."
+     ],
+     "detail",
+     "Because the animal does not have to keep its temperature constant, it sweats less and therefore saves precious water."
+    ],
+    [
+     "Which of the following is NOT mentioned as a way camels are protected from their environment?",
+     [
+      "Thick fur that reflects sunlight",
+      "Long double rows of eyelashes",
+      "Nostrils that can close",
+      "Wide, padded feet"
+     ],
+     "not",
+     ""
+    ]
+   ]
   }
  ],
  "t_conv": [
@@ -634,6 +919,65 @@
      "Just fill in the form on the student portal and I'll approve it."
     ]
    ]
+  },
+  {
+   "t": "Conversation: booking a group study room",
+   "x": [
+    "Student: Hi, my project group needs somewhere quiet to work on our presentation. Can we use one of the group study rooms?",
+    "Librarian: Yes, you can. How many people are in your group?",
+    "Student: Five, including me.",
+    "Librarian: OK, the small rooms are for up to four people, so you'll need one of the large rooms on the second floor. When would you like it?",
+    "Student: Tomorrow afternoon, if possible, from two until five.",
+    "Librarian: I'm afraid rooms can only be booked for two hours at a time. Would two until four work?",
+    "Student: Yes, that's fine. Does the room have a screen? We want to practise with our slides.",
+    "Librarian: All the large rooms have a screen, but you'll need to bring your own laptop cable. I'll just need your student card to complete the booking."
+   ],
+   "q": [
+    [
+     "Why does the student talk to the librarian?",
+     [
+      "To book a room for a group project",
+      "To borrow a laptop",
+      "To complain about noise in the library",
+      "To return some books"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "Why does the group need a large room?",
+     [
+      "The small rooms are only for up to four people.",
+      "The small rooms have no screens.",
+      "The small rooms are all booked.",
+      "The group wants to eat lunch there."
+     ],
+     "gap",
+     "the small rooms are for up to four people, so you'll need one of the large rooms"
+    ],
+    [
+     "For how long can the group use the room?",
+     [
+      "2 hours",
+      "3 hours",
+      "4 hours",
+      "1 hour"
+     ],
+     "gap",
+     "rooms can only be booked for two hours at a time"
+    ],
+    [
+     "What does the student need to bring?",
+     [
+      "A laptop cable",
+      "A screen",
+      "A booking fee",
+      "A letter from the teacher"
+     ],
+     "gap",
+     "you'll need to bring your own laptop cable"
+    ]
+   ]
   }
  ],
  "t_ann": [
@@ -720,6 +1064,49 @@
      ],
      "gap",
      "hot drinks in closed cups are permitted"
+    ]
+   ]
+  },
+  {
+   "t": "Announcement: lost property office move",
+   "x": [
+    "Good morning, everyone. Please note that from next Monday, the campus lost property office will move from the main reception to Room twelve in the Student Services building.",
+    "The new office will be open from nine until one, Monday to Friday. Items that are not collected within thirty days will be given to a local charity.",
+    "If you have lost something valuable, such as a phone or a wallet, you can also report it online through the student portal, and we will email you if it is found."
+   ],
+   "q": [
+    [
+     "Where will the lost property office be from next Monday?",
+     [
+      "Room 12 in the Student Services building",
+      "At the main reception",
+      "Room 20 in the library",
+      "In the Student Union café"
+     ],
+     "gap",
+     "Room twelve in the Student Services building"
+    ],
+    [
+     "What happens to items that are not collected within 30 days?",
+     [
+      "They are given to a local charity.",
+      "They are sold online.",
+      "They are thrown away.",
+      "They are sent to the police."
+     ],
+     "gap",
+     "Items that are not collected within thirty days will be given to a local charity."
+    ],
+    [
+     "How can students report a lost phone?",
+     [
+      "Online through the student portal",
+      "By calling the main reception",
+      "By writing a letter",
+      "Only in person on Mondays"
+     ],
+     "gap",
+     "you can also report it online through the student portal"
     ]
    ]
   }
@@ -830,6 +1217,60 @@
      ],
      "gap",
      "most of the blue light has been scattered away, leaving mainly the reds and oranges"
+    ]
+   ]
+  },
+  {
+   "t": "Academic talk: why leaves change colour in autumn",
+   "x": [
+    "Today I want to explain one of the most beautiful sights of the year: the changing colours of leaves in autumn. During spring and summer, leaves are green because they contain large amounts of chlorophyll, the substance that plants use to capture energy from sunlight and make their food.",
+    "As the days become shorter and cooler, many trees stop producing chlorophyll, and the green colour slowly breaks down. Interestingly, yellow and orange pigments have been in the leaves all summer. They were simply hidden by the strong green colour, and now they finally become visible.",
+    "Red and purple colours are different. In some trees, such as certain maples, these pigments are actually produced in autumn. Scientists are still discussing exactly why trees make them, but one popular idea is that they protect the leaf from too much sunlight while the tree takes back useful nutrients before the leaf falls."
+   ],
+   "q": [
+    [
+     "What is the talk mainly about?",
+     [
+      "Why leaves change colour in autumn",
+      "How trees grow taller",
+      "Why some trees keep their leaves in winter",
+      "How to identify maple trees"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What do plants use chlorophyll for?",
+     [
+      "To capture energy from sunlight and make food",
+      "To protect leaves from cold",
+      "To produce red colours",
+      "To store water"
+     ],
+     "gap",
+     "the substance that plants use to capture energy from sunlight and make their food"
+    ],
+    [
+     "What does the speaker say about yellow and orange pigments?",
+     [
+      "They are in the leaves all summer but hidden by green.",
+      "They are produced only in autumn.",
+      "They appear only in maple trees.",
+      "They make leaves fall faster."
+     ],
+     "gap",
+     "yellow and orange pigments have been in the leaves all summer"
+    ],
+    [
+     "According to one idea, why might trees produce red pigments?",
+     [
+      "To protect the leaf from too much sunlight",
+      "To attract insects",
+      "To keep the leaf warm at night",
+      "To make chlorophyll"
+     ],
+     "gap",
+     "they protect the leaf from too much sunlight"
     ]
    ]
   }
@@ -975,6 +1416,82 @@
      "B for 'black'"
     ]
    ]
+  },
+  {
+   "t": "From Running Machine to Safety Bicycle",
+   "x": [
+    "A. The first machine that resembled a bicycle was built in 1817 by Karl Drais, a German inventor. Known as the 'running machine', it had two wheels in a line and a wooden frame, but no pedals. Riders sat on it and pushed themselves along the ground with their feet. Although it attracted public interest for a short time, it never became a widely used form of transport.",
+    "B. In the 1860s, makers in France attached pedals directly to the front wheel. These machines were faster, but their iron-covered wooden wheels made every journey uncomfortable, and in English they earned the nickname 'boneshakers'. To travel further with each turn of the pedals, makers then began building bicycles with a very large front wheel. These 'high-wheelers', later called penny-farthings, were quick but dangerous, because riders sat high above the ground and could easily fall forwards.",
+    "C. The design that changed everything appeared in the 1880s. The so-called safety bicycle had two wheels of similar size and a chain that connected the pedals to the back wheel. Riders could now place their feet on the ground when they stopped. Soon afterwards, air-filled rubber tyres made cycling far more comfortable, and the bicycle quickly became popular with ordinary people, including many women, for whom it offered a new kind of independence."
+   ],
+   "q": [
+    [
+     "Drais's running machine had pedals.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "but no pedals",
+     true
+    ],
+    [
+     "Riding a boneshaker was uncomfortable.",
+     [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "tfng",
+     "their iron-covered wooden wheels made every journey uncomfortable",
+     true
+    ],
+    [
+     "Penny-farthings were more expensive than boneshakers.",
+     [
+      "Not Given",
+      "True",
+      "False"
+     ],
+     "tfng",
+     "(The text does not compare the prices of different bicycles.)",
+     true
+    ],
+    [
+     "On a safety bicycle, the chain connected the pedals to the front wheel.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "a chain that connected the pedals to the back wheel",
+     true
+    ],
+    [
+     "Which heading best fits paragraph B?",
+     [
+      "Faster but riskier designs",
+      "A German invention without pedals",
+      "Cycling and independence for women",
+      "How rubber tyres are made"
+     ],
+     "heading",
+     "These 'high-wheelers', later called penny-farthings, were quick but dangerous"
+    ],
+    [
+     "What could riders of the safety bicycle do that was difficult on a penny-farthing?",
+     [
+      "Put their feet on the ground when they stopped",
+      "Ride without any wheels",
+      "Travel without pedalling",
+      "Carry two passengers"
+     ],
+     "detail",
+     "Riders could now place their feet on the ground when they stopped."
+    ]
+   ]
   }
  ],
  "i_l1": [
@@ -1107,6 +1624,79 @@
      ],
      "gap",
      "students pay seventy-five"
+    ]
+   ]
+  },
+  {
+   "t": "Part 1: booking a city walking tour",
+   "x": [
+    "Man: Good morning, Old Town Walking Tours. How can I help you?",
+    "Woman: Hi, I'd like to book a place on one of your tours for this weekend.",
+    "Man: Of course. We have a history tour on Saturday and a food tour on Sunday.",
+    "Woman: The food tour sounds fun. How much is it?",
+    "Man: It's twenty-four pounds per person, and that includes all the tastings.",
+    "Woman: Great. I'd like to book for three people, please.",
+    "Man: No problem. Could I have your surname?",
+    "Woman: It's Kaplan. K, A, P, L, A, N.",
+    "Man: Thank you. The tour starts at quarter to eleven, and we meet outside the central post office.",
+    "Woman: How long does it last?",
+    "Man: About three hours, so you'll finish at around quarter to two."
+   ],
+   "q": [
+    [
+     "On which day is the food tour?",
+     [
+      "Sunday",
+      "Saturday",
+      "Friday",
+      "Monday"
+     ],
+     "gap",
+     "a food tour on Sunday"
+    ],
+    [
+     "How much does the tour cost per person?",
+     [
+      "£24",
+      "£42",
+      "£20",
+      "£34"
+     ],
+     "gap",
+     "It's twenty-four pounds per person"
+    ],
+    [
+     "What is the woman's surname?",
+     [
+      "Kaplan",
+      "Caplan",
+      "Kaplen",
+      "Kablan"
+     ],
+     "gap",
+     "K, A, P, L, A, N."
+    ],
+    [
+     "What time does the tour start?",
+     [
+      "10:45",
+      "11:15",
+      "10:15",
+      "11:45"
+     ],
+     "gap",
+     "The tour starts at quarter to eleven"
+    ],
+    [
+     "Where does the group meet?",
+     [
+      "Outside the central post office",
+      "At the train station",
+      "Inside the tourist office",
+      "Outside the town hall"
+     ],
+     "gap",
+     "we meet outside the central post office"
     ]
    ]
   }
@@ -1245,6 +1835,73 @@
      "which made it cheap enough for newspapers and books to be produced in huge numbers"
     ]
    ]
+  },
+  {
+   "t": "Part 4: the story of glass",
+   "x": [
+    "Today I'm going to talk about glass, one of the oldest materials made by humans.",
+    "Glass is made mainly from sand, which is heated together with a few other substances until it melts at around fifteen hundred degrees Celsius. When the hot liquid cools, it becomes hard but stays transparent.",
+    "More than four thousand years ago, people in Mesopotamia were already making small glass beads, which were valued like precious stones.",
+    "A major change came around two thousand years ago, when craftsmen in the eastern Mediterranean discovered glassblowing. By blowing air through a long tube into hot glass, they could quickly make thin bottles and cups.",
+    "Finally, in the nineteen fifties, a British engineer, Alastair Pilkington, developed the float glass method, in which hot glass is poured onto a bath of melted tin. This produces large, perfectly flat sheets, and it is still used to make most window glass today."
+   ],
+   "q": [
+    [
+     "What is glass mainly made from?",
+     [
+      "Sand",
+      "Tin",
+      "Clay",
+      "Salt"
+     ],
+     "gap",
+     "Glass is made mainly from sand"
+    ],
+    [
+     "What were people in Mesopotamia making more than 4,000 years ago?",
+     [
+      "Small glass beads",
+      "Glass windows",
+      "Thin bottles",
+      "Glass cups"
+     ],
+     "gap",
+     "people in Mesopotamia were already making small glass beads"
+    ],
+    [
+     "What did glassblowing allow craftsmen to do?",
+     [
+      "Make thin bottles and cups quickly",
+      "Produce flat sheets of glass",
+      "Melt sand at lower temperatures",
+      "Make glass beads"
+     ],
+     "gap",
+     "they could quickly make thin bottles and cups"
+    ],
+    [
+     "In the float glass method, what is hot glass poured onto?",
+     [
+      "Melted tin",
+      "Cold water",
+      "Wet sand",
+      "A metal tube"
+     ],
+     "gap",
+     "hot glass is poured onto a bath of melted tin"
+    ],
+    [
+     "What is float glass mainly used for today?",
+     [
+      "Windows",
+      "Beads",
+      "Bottles",
+      "Jewellery"
+     ],
+     "gap",
+     "it is still used to make most window glass today"
+    ]
+   ]
   }
  ],
  "speak": {
@@ -1252,29 +1909,38 @@
    "Please collect your exam results from the faculty office.",
    "The workshop on academic writing starts at four o'clock.",
    "Students must return all library books before the end of the semester.",
-   "The shuttle bus leaves from the main gate every twenty minutes."
+   "The shuttle bus leaves from the main gate every twenty minutes.",
+   "The campus café will close early on Friday afternoon.",
+   "Please make sure your name is written on the first page of your report."
   ],
   "toefl_interview": [
    "What is the most useful thing you have learned outside the classroom?",
    "Would you rather take an online course or a face-to-face course? Why?",
    "Describe a skill you would like to learn in the next year and explain why.",
-   "Some students work part-time while they study. Do you think this is a good idea? Why or why not?"
+   "Some students work part-time while they study. Do you think this is a good idea? Why or why not?",
+   "Tell me about a teacher who had a strong influence on you.",
+   "Do you think it is better to study alone or in a group? Explain your answer."
   ],
   "ielts_p1": [
    "Do you prefer studying in the morning or at night?",
    "What is your favourite season of the year?",
    "How often do you use public transport?",
-   "Do you enjoy cooking? Why or why not?"
+   "Do you enjoy cooking? Why or why not?",
+   "Do you like reading books? What kind of books do you read?",
+   "How do you usually spend your weekends?"
   ],
   "ielts_p2": [
    "Describe a time when you helped someone.\nYou should say:\n• who you helped\n• what the situation was\n• how you helped them\nand explain how you felt about it.",
-   "Describe a place you visited that you would like to go back to.\nYou should say:\n• where it was\n• when you went there\n• what you did there\nand explain why you would like to return."
+   "Describe a place you visited that you would like to go back to.\nYou should say:\n• where it was\n• when you went there\n• what you did there\nand explain why you would like to return.",
+   "Describe a useful object that you use every day.\nYou should say:\n• what it is\n• when you got it\n• how often you use it\nand explain why it is useful to you."
   ],
   "ielts_p3": [
    "Why do some people find it hard to ask for help?",
    "Should schools teach practical life skills such as cooking and managing money?",
    "How has tourism changed the places that people like to visit?",
-   "Do you think people will travel more or less in the future? Why?"
+   "Do you think people will travel more or less in the future? Why?",
+   "How has technology changed the way people shop?",
+   "Why do some people prefer to repair things rather than replace them?"
   ]
  }
 }
