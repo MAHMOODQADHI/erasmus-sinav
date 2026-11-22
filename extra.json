@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-11-14",
+ "version": 4,
+ "updated": "2026-11-22",
  "t_cw": [
   {
    "q": "Complete the word:\nThe new policy will aff___ all first-year students.",
@@ -159,6 +159,66 @@
     "ate",
     "ating",
     "ated"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe museum offers a disc___ to students with a valid card.",
+   "o": [
+    "ount",
+    "over",
+    "uss",
+    "ipline"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nToo much plastic waste is harmful to the envir___.",
+   "o": [
+    "onment",
+    "onmental",
+    "onmentally",
+    "oning"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nYou can improve your pronun___ by listening to fluent speakers.",
+   "o": [
+    "ciation",
+    "ce",
+    "ced",
+    "cing"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe lecturer gave several exam___ to illustrate her point.",
+   "o": [
+    "ples",
+    "ple",
+    "ining",
+    "iners"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThere has been a grad___ increase in student numbers over the past decade.",
+   "o": [
+    "ual",
+    "ually",
+    "uate",
+    "uation"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nAll visitors are req___ to sign in at reception.",
+   "o": [
+    "uired",
+    "uiring",
+    "uirement",
+    "uire"
    ],
    "tk": "complete"
   }
@@ -339,6 +399,72 @@
     "Speaking of Doctor Aksoy, she's nice."
    ],
    "fk": "phone"
+  },
+  {
+   "audio": "Excuse me, the projector in this classroom has stopped working again.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "I'm sorry about that. I'll send a technician right away.",
+    "Yes, the film was very interesting.",
+    "The project is due next week.",
+    "I usually work in the afternoon."
+   ],
+   "fk": "complaint"
+  },
+  {
+   "audio": "I'm so nervous about giving my presentation tomorrow.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "You'll be fine. You've prepared really well.",
+    "Thanks, I enjoyed your presentation.",
+    "It was yesterday morning.",
+    "Yes, I'd love a present."
+   ],
+   "fk": "reassure"
+  },
+  {
+   "audio": "Are you ready to order, or do you need a few more minutes?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "I think I'm ready. I'll have the vegetable soup, please.",
+    "The kitchen is at the back.",
+    "It took twenty minutes to walk here.",
+    "Yes, everything is in alphabetical order."
+   ],
+   "fk": "restaurant"
+  },
+  {
+   "audio": "Is this the right platform for the train to the airport?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "No, you need platform three, just across the bridge.",
+    "The flight was very comfortable.",
+    "I'm training for a race.",
+    "Yes, I packed my suitcase last night."
+   ],
+   "fk": "travel"
+  },
+  {
+   "audio": "Printing our poster costs twenty euros, so how about we split the cost?",
+   "q": "You will hear a suggestion. Choose the best response.",
+   "o": [
+    "That seems fair. I'll pay half.",
+    "The poster is on the wall.",
+    "I walked halfway up the hill.",
+    "The printer is next to the lift."
+   ],
+   "fk": "negotiate"
+  },
+  {
+   "audio": "I think first-year students have far too many group projects.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "I see your point, but I think they teach useful teamwork skills.",
+    "I'm in group B, on the second floor.",
+    "The first bus leaves at seven.",
+    "No, thank you, I've already had enough to eat."
+   ],
+   "fk": "disagree"
   }
  ],
  "t_build": [
@@ -451,6 +577,46 @@
     "such cold a day"
    ],
    "rk": "so_such"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"She ___ since eight o'clock.\"",
+   "o": [
+    "has been studying in the library",
+    "has studying been in the library",
+    "been has studying in the library",
+    "has been in studying the library"
+   ],
+   "rk": "ppc"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"I would ___ tonight.\"",
+   "o": [
+    "rather stay at home than go out",
+    "rather at home stay than go out",
+    "rather stay at home go than out",
+    "stay rather than at home go out"
+   ],
+   "rk": "would_rather"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"My grandfather ___ when he was a boy.\"",
+   "o": [
+    "used to walk five kilometres to school",
+    "to used walk five kilometres to school",
+    "used walk to five kilometres to school",
+    "walk used to five kilometres to school"
+   ],
+   "rk": "used_to"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"The more you practise, ___.\"",
+   "o": [
+    "the more confident you become",
+    "more the confident you become",
+    "the confident more you become",
+    "you the more confident become"
+   ],
+   "rk": "comparative"
   }
  ],
  "t_daily": [
@@ -602,6 +768,61 @@
      ],
      "infer",
      "Places in the workshop are limited to 15"
+    ]
+   ]
+  },
+  {
+   "t": "Messages: planning a museum visit",
+   "x": [
+    "Elif (9:14): Hi both! Our art history class has to visit the City Museum before Friday's seminar. Shall we go together on Wednesday afternoon? Entry is free for students on Wednesdays, but you have to show your student card.",
+    "Omar (9:20): Wednesday works for me, but my lab doesn't finish until 2:30. I could be at the museum by 3:15. Is that too late? I think it closes at 6.",
+    "Lena (9:26): That's plenty of time. I went last year and two hours was enough. Just don't bring a big backpack. They make you leave large bags in a locker, and it needs a one-euro coin.",
+    "Elif (9:31): Great, let's meet at the main entrance at 3:15. I'll print the worksheet for all three of us, so you only need to bring a pencil. Pens aren't allowed in the galleries!"
+   ],
+   "q": [
+    [
+     "Why do the students want to visit the museum?",
+     [
+      "They need to go for their art history class.",
+      "They want to apply for jobs there.",
+      "They are meeting their lab teacher there.",
+      "They are planning a birthday party."
+     ],
+     "detail",
+     "Our art history class has to visit the City Museum before Friday's seminar."
+    ],
+    [
+     "Why can't Omar arrive earlier?",
+     [
+      "He has a lab until 2:30.",
+      "He has a seminar until 3:15.",
+      "He has to print a worksheet.",
+      "He needs to find his student card."
+     ],
+     "detail",
+     "my lab doesn't finish until 2:30"
+    ],
+    [
+     "What does Lena advise the others to do?",
+     [
+      "Avoid bringing a large backpack",
+      "Buy their tickets in advance",
+      "Stay until the museum closes",
+      "Take a pen for the worksheet"
+     ],
+     "detail",
+     "Just don't bring a big backpack."
+    ],
+    [
+     "What can be inferred about Lena?",
+     [
+      "She has some experience of visiting the museum.",
+      "She works at the museum.",
+      "She has never studied art history.",
+      "She will arrive before the others."
+     ],
+     "infer",
+     "I went last year and two hours was enough."
     ]
    ]
   }
@@ -801,6 +1022,71 @@
      ""
     ]
    ]
+  },
+  {
+   "t": "Why Rivers Bend",
+   "x": [
+    "Seen from the air, rivers that cross flat land rarely follow a straight line. Instead, they wind from side to side in a series of curves called meanders. The term comes from the ancient name of the Büyük Menderes, a river in western Turkey that was well known for its winding course.",
+    "A meander can begin with a slight irregularity, such as a fallen tree or a patch of softer soil, that pushes the current towards one bank. Once a curve has formed, water flows faster along its outside edge and gradually wears the bank away. On the inside of the curve, where the water moves more slowly, it drops some of the sand and mud that it is carrying. As this material accumulates, the outer bank retreats and the inner bank grows, so the bend becomes increasingly pronounced.",
+    "Over many years, two neighbouring bends may move so close together that only a narrow strip of land separates them. During a flood, the river can break through this strip and take the shorter route. The abandoned curve is eventually sealed off by mud and sand, leaving a curved body of water known as an oxbow lake. Such lakes are usually temporary: without a regular flow of water, they slowly fill with sediment and plants until they turn into marshes or dry land."
+   ],
+   "q": [
+    [
+     "What is the passage mainly about?",
+     [
+      "How river bends form and change over time",
+      "Why floods are becoming more frequent",
+      "How people straighten rivers for transport",
+      "Which plants grow beside lakes"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "According to paragraph 2, what happens on the inside of a curve?",
+     [
+      "Slow-moving water drops sand and mud.",
+      "Fast-moving water removes the bank.",
+      "Trees stop the river from flowing.",
+      "The water becomes much deeper."
+     ],
+     "detail",
+     "On the inside of the curve, where the water moves more slowly, it drops some of the sand and mud that it is carrying."
+    ],
+    [
+     "The word \"accumulates\" in paragraph 2 is closest in meaning to:",
+     [
+      "builds up",
+      "washes away",
+      "dries out",
+      "breaks apart"
+     ],
+     "vocab",
+     "As this material accumulates, the outer bank retreats and the inner bank grows"
+    ],
+    [
+     "The word \"they\" in the phrase \"they slowly fill with sediment\" refers to:",
+     [
+      "oxbow lakes",
+      "marshes",
+      "plants",
+      "floods"
+     ],
+     "ref",
+     "Such lakes are usually temporary: without a regular flow of water, they slowly fill with sediment and plants"
+    ],
+    [
+     "What can be inferred about a river just after it breaks through a narrow strip of land?",
+     [
+      "Its course becomes shorter than before.",
+      "It stops carrying any mud.",
+      "It flows back towards its source.",
+      "It forms a sharper bend at that point."
+     ],
+     "infer",
+     "During a flood, the river can break through this strip and take the shorter route."
+    ]
+   ]
   }
  ],
  "t_conv": [
@@ -978,6 +1264,65 @@
      "you'll need to bring your own laptop cable"
     ]
    ]
+  },
+  {
+   "t": "Conversation: choosing a research paper topic",
+   "x": [
+    "Student: Professor, do you have a minute? I wanted to check my topic for the research paper.",
+    "Professor: Of course. What are you thinking of writing about?",
+    "Student: The history of public transport in Europe.",
+    "Professor: It's interesting, but it's far too broad for two thousand words. Could you focus on one city?",
+    "Student: Maybe the trams in Lisbon? I'm going there next term, and I've already found a few articles.",
+    "Professor: That's much better. Try to include at least one primary source, such as an old timetable or a newspaper report.",
+    "Student: Where would I find something like that?",
+    "Professor: Ask Mrs Novak in the library. She's in charge of the digital archives. Then email me a short outline by next Tuesday."
+   ],
+   "q": [
+    [
+     "Why does the student speak to the professor?",
+     [
+      "To get advice on a paper topic",
+      "To ask for more time to finish a paper",
+      "To request a reference for a study trip",
+      "To discuss a low mark"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What problem does the professor see with the first topic?",
+     [
+      "It is too broad.",
+      "It is too modern.",
+      "Another student has chosen it.",
+      "There are no articles about it."
+     ],
+     "gap",
+     "it's far too broad for two thousand words"
+    ],
+    [
+     "Which of these is given as an example of a primary source?",
+     [
+      "An old timetable",
+      "A recent textbook",
+      "A travel blog",
+      "A lecture handout"
+     ],
+     "gap",
+     "at least one primary source, such as an old timetable or a newspaper report"
+    ],
+    [
+     "What must the student send by next Tuesday?",
+     [
+      "A short outline",
+      "The finished paper",
+      "A list of cities",
+      "An application to use the library"
+     ],
+     "gap",
+     "Then email me a short outline by next Tuesday."
+    ]
+   ]
   }
  ],
  "t_ann": [
@@ -1107,6 +1452,49 @@
      ],
      "gap",
      "you can also report it online through the student portal"
+    ]
+   ]
+  },
+  {
+   "t": "Announcement: hot water repairs in halls",
+   "x": [
+    "Good evening, residents. Because of repairs to the heating system, there will be no hot water in Maple Hall this Thursday from eight in the morning until four in the afternoon.",
+    "During this time, you are welcome to use the showers in the sports centre free of charge. Just show your room key at the front desk.",
+    "The laundry room will also be closed all day on Thursday, but it will reopen at seven on Friday morning. We apologise for any inconvenience."
+   ],
+   "q": [
+    [
+     "Why will there be no hot water on Thursday?",
+     [
+      "The heating system is being repaired.",
+      "The showers are being painted.",
+      "The sports centre is using it all.",
+      "New washing machines are being fitted."
+     ],
+     "gap",
+     "Because of repairs to the heating system"
+    ],
+    [
+     "What must residents show to use the sports centre showers for free?",
+     [
+      "Their room key",
+      "Their student card",
+      "A printed email",
+      "A membership card"
+     ],
+     "gap",
+     "Just show your room key at the front desk."
+    ],
+    [
+     "When will the laundry room reopen?",
+     [
+      "At 7:00 on Friday morning",
+      "At 4:00 on Thursday afternoon",
+      "At 8:00 on Friday morning",
+      "At 7:00 on Thursday evening"
+     ],
+     "gap",
+     "it will reopen at seven on Friday morning"
     ]
    ]
   }
@@ -1271,6 +1659,60 @@
      ],
      "gap",
      "they protect the leaf from too much sunlight"
+    ]
+   ]
+  },
+  {
+   "t": "Academic talk: why the sea is salty",
+   "x": [
+    "If you have ever swallowed seawater by accident, you know that it tastes very different from river water. On average, one kilogram of seawater contains about thirty-five grams of dissolved salts. So today, let's ask where all that salt comes from.",
+    "Much of it begins on land. Rainwater is naturally slightly acidic, so as it runs over rocks, it slowly dissolves tiny amounts of minerals. Rivers carry these minerals to the sea. Openings in the sea floor, called hydrothermal vents, release dissolved minerals as well. When seawater evaporates, the water rises into the air, but the salts are left behind, and over a very long time they have become concentrated.",
+    "However, not every sea is equally salty. The Baltic Sea has fairly low levels of salt because many rivers flow into it and evaporation is limited. The Red Sea, by contrast, is saltier than average, because it is hot, gets very little rain and has almost no rivers flowing into it."
+   ],
+   "q": [
+    [
+     "What is the talk mainly about?",
+     [
+      "Where sea salt comes from and why its level varies",
+      "How salt is removed to make drinking water",
+      "Why rivers are important for transport",
+      "How animals survive on the sea floor"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "How much dissolved salt is in one kilogram of average seawater?",
+     [
+      "About 35 grams",
+      "About 5 grams",
+      "About 53 grams",
+      "About 350 grams"
+     ],
+     "gap",
+     "one kilogram of seawater contains about thirty-five grams of dissolved salts"
+    ],
+    [
+     "What happens to salts when seawater evaporates?",
+     [
+      "They are left behind in the sea.",
+      "They rise into the air with the water.",
+      "They turn into rainwater.",
+      "They flow back into rivers."
+     ],
+     "gap",
+     "the water rises into the air, but the salts are left behind"
+    ],
+    [
+     "Why is the Baltic Sea less salty than many other seas?",
+     [
+      "Many rivers flow into it and evaporation is limited.",
+      "It has no openings to any other sea.",
+      "It is hot and receives little rain.",
+      "Its rocks contain no minerals."
+     ],
+     "gap",
+     "The Baltic Sea has fairly low levels of salt because many rivers flow into it and evaporation is limited."
     ]
    ]
   }
@@ -1492,6 +1934,82 @@
      "Riders could now place their feet on the ground when they stopped."
     ]
    ]
+  },
+  {
+   "t": "A Penny to Send a Letter",
+   "x": [
+    "A. In early nineteenth-century Britain, sending a letter was expensive and complicated. The price depended on the distance travelled and on the number of sheets of paper, and it was usually the receiver who paid. Some people refused to accept their letters, so the post office had carried them for nothing. Others avoided the cost by filling a single page with writing in two directions, one set of lines across the other.",
+    "B. In 1837, Rowland Hill, a former schoolteacher, published a plan for reform. He argued that the cost of moving a letter between towns was very small, and that much of the expense came from handling it and collecting the money. He therefore proposed a low, uniform price, based on weight and paid in advance. The idea won wide public support, and in January 1840 a standard charge of one penny was introduced for ordinary letters within the country.",
+    "C. In May of the same year, the world's first adhesive postage stamp, the Penny Black, came into use. It showed the head of Queen Victoria but not the name of the country, a tradition that British stamps still follow. The design had one weakness: the red ink used to cancel the stamps was hard to see on black and could be removed, allowing stamps to be used again. In 1841, the colour was changed to red-brown and cancellations were made in black. Other countries soon introduced stamps of their own."
+   ],
+   "q": [
+    [
+     "Before the reform, the person receiving a letter usually paid for it.",
+     [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "tfng",
+     "it was usually the receiver who paid",
+     true
+    ],
+    [
+     "Hill believed that moving letters between towns was the main cost of the postal service.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "He argued that the cost of moving a letter between towns was very small",
+     true
+    ],
+    [
+     "Hill had worked for the post office before 1837.",
+     [
+      "Not Given",
+      "True",
+      "False"
+     ],
+     "tfng",
+     "(The text says he was a former schoolteacher but does not say whether he had also worked for the post office.)",
+     true
+    ],
+    [
+     "The Penny Black showed the name of the country.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "It showed the head of Queen Victoria but not the name of the country",
+     true
+    ],
+    [
+     "Which heading best fits paragraph B?",
+     [
+      "A proposal for a simple, cheaper system",
+      "A weakness in the design of a stamp",
+      "Tricks for avoiding high charges",
+      "The spread of stamps to other countries"
+     ],
+     "heading",
+     "He therefore proposed a low, uniform price, based on weight and paid in advance."
+    ],
+    [
+     "Why was the colour of the stamp changed in 1841?",
+     [
+      "The cancellation marks did not work well on black.",
+      "Black ink had become too expensive.",
+      "The Queen disliked her picture.",
+      "The price of sending a letter had risen."
+     ],
+     "detail",
+     "the red ink used to cancel the stamps was hard to see on black and could be removed"
+    ]
+   ]
   }
  ],
  "i_l1": [
@@ -1699,6 +2217,78 @@
      "we meet outside the central post office"
     ]
    ]
+  },
+  {
+   "t": "Part 1: reserving a guest house room",
+   "x": [
+    "Woman: Good afternoon, Harbour View Guest House. How may I help you?",
+    "Man: Hello. I'd like a room for my parents, who are coming to visit me in April.",
+    "Woman: Certainly. Which nights do they need?",
+    "Man: They arrive on Friday the sixteenth and leave on Monday the nineteenth, so three nights.",
+    "Woman: We have a double room at the back for sixty-two pounds a night, or one with a sea view for seventy-eight.",
+    "Man: They'd love the sea view, so I'll take that one. Is breakfast included?",
+    "Woman: Yes, it's served from half past seven until ten. And what name is the booking under?",
+    "Man: Korkmaz. That's K, O, R, K, M, A, Z.",
+    "Woman: Thank you. And a contact number, please?",
+    "Man: It's oh seven seven, four one eight, two nine five three."
+   ],
+   "q": [
+    [
+     "On what date will the parents arrive?",
+     [
+      "Friday 16 April",
+      "Friday 6 April",
+      "Monday 19 April",
+      "Thursday 15 April"
+     ],
+     "gap",
+     "They arrive on Friday the sixteenth"
+    ],
+    [
+     "How much does the chosen room cost per night?",
+     [
+      "£78",
+      "£62",
+      "£87",
+      "£72"
+     ],
+     "gap",
+     "one with a sea view for seventy-eight"
+    ],
+    [
+     "What time does breakfast start?",
+     [
+      "7:30",
+      "7:00",
+      "8:30",
+      "10:00"
+     ],
+     "gap",
+     "it's served from half past seven until ten"
+    ],
+    [
+     "What surname is the booking under?",
+     [
+      "Korkmaz",
+      "Korkmas",
+      "Kormkaz",
+      "Corkmaz"
+     ],
+     "gap",
+     "That's K, O, R, K, M, A, Z."
+    ],
+    [
+     "What is the man's contact number?",
+     [
+      "077 418 2953",
+      "077 481 2953",
+      "077 418 2935",
+      "070 418 2953"
+     ],
+     "gap",
+     "oh seven seven, four one eight, two nine five three"
+    ]
+   ]
   }
  ],
  "i_l4": [
@@ -1902,6 +2492,73 @@
      "it is still used to make most window glass today"
     ]
    ]
+  },
+  {
+   "t": "Part 4: the development of clocks",
+   "x": [
+    "This morning, we'll trace the development of the clock, from shadows to electronics.",
+    "Around three and a half thousand years ago, Egyptians were using sundials, which show the time by the position of a shadow. These were useless at night, so people also used water clocks, which measured time by the steady flow of water from a container.",
+    "Mechanical clocks appeared in Europe towards the end of the thirteenth century. They were driven by falling weights, and many had no hands or face at all. They simply rang a bell to announce the hour.",
+    "A great improvement came in sixteen fifty-six, when the Dutch scientist Christiaan Huygens designed a pendulum clock. Because a pendulum swings very regularly, the typical error fell from around fifteen minutes a day to less than one minute.",
+    "The next leap was electronic. The first quartz clock was built in nineteen twenty-seven. It used the rapid vibrations of a crystal to keep time. At first such clocks filled large cabinets, but by nineteen sixty-nine the technology was small enough to be sold in a wristwatch."
+   ],
+   "q": [
+    [
+     "What was the main disadvantage of sundials?",
+     [
+      "They did not work at night.",
+      "They were too heavy to build.",
+      "They needed a supply of water.",
+      "They made too much noise."
+     ],
+     "gap",
+     "These were useless at night"
+    ],
+    [
+     "What powered the first mechanical clocks in Europe?",
+     [
+      "Falling weights",
+      "Flowing water",
+      "A swinging pendulum",
+      "Vibrating crystals"
+     ],
+     "gap",
+     "They were driven by falling weights"
+    ],
+    [
+     "How did many early mechanical clocks tell people the hour?",
+     [
+      "By ringing a bell",
+      "By moving two hands",
+      "By casting a shadow",
+      "By lighting a lamp"
+     ],
+     "gap",
+     "They simply rang a bell to announce the hour."
+    ],
+    [
+     "When did Huygens design his pendulum clock?",
+     [
+      "1656",
+      "1665",
+      "1556",
+      "1927"
+     ],
+     "gap",
+     "A great improvement came in sixteen fifty-six"
+    ],
+    [
+     "What did quartz clocks use to keep time?",
+     [
+      "The vibrations of a crystal",
+      "The flow of sand",
+      "The swing of a metal rod",
+      "The movement of a spring"
+     ],
+     "gap",
+     "It used the rapid vibrations of a crystal to keep time."
+    ]
+   ]
   }
  ],
  "speak": {
@@ -1911,7 +2568,9 @@
    "Students must return all library books before the end of the semester.",
    "The shuttle bus leaves from the main gate every twenty minutes.",
    "The campus café will close early on Friday afternoon.",
-   "Please make sure your name is written on the first page of your report."
+   "Please make sure your name is written on the first page of your report.",
+   "The chemistry lab has moved to the third floor.",
+   "You can renew your student card online or at the front desk."
   ],
   "toefl_interview": [
    "What is the most useful thing you have learned outside the classroom?",
@@ -1919,7 +2578,9 @@
    "Describe a skill you would like to learn in the next year and explain why.",
    "Some students work part-time while they study. Do you think this is a good idea? Why or why not?",
    "Tell me about a teacher who had a strong influence on you.",
-   "Do you think it is better to study alone or in a group? Explain your answer."
+   "Do you think it is better to study alone or in a group? Explain your answer.",
+   "How do you usually prepare for an important presentation?",
+   "Do you think all university students should spend a term abroad? Why or why not?"
   ],
   "ielts_p1": [
    "Do you prefer studying in the morning or at night?",
@@ -1927,12 +2588,15 @@
    "How often do you use public transport?",
    "Do you enjoy cooking? Why or why not?",
    "Do you like reading books? What kind of books do you read?",
-   "How do you usually spend your weekends?"
+   "How do you usually spend your weekends?",
+   "What kind of music do you like listening to?",
+   "Is there a park or green space near your home?"
   ],
   "ielts_p2": [
    "Describe a time when you helped someone.\nYou should say:\n• who you helped\n• what the situation was\n• how you helped them\nand explain how you felt about it.",
    "Describe a place you visited that you would like to go back to.\nYou should say:\n• where it was\n• when you went there\n• what you did there\nand explain why you would like to return.",
-   "Describe a useful object that you use every day.\nYou should say:\n• what it is\n• when you got it\n• how often you use it\nand explain why it is useful to you."
+   "Describe a useful object that you use every day.\nYou should say:\n• what it is\n• when you got it\n• how often you use it\nand explain why it is useful to you.",
+   "Describe an event you enjoyed at your school or university.\nYou should say:\n• what the event was\n• who was there\n• what you did during it\nand explain why you enjoyed it."
   ],
   "ielts_p3": [
    "Why do some people find it hard to ask for help?",
@@ -1940,7 +2604,9 @@
    "How has tourism changed the places that people like to visit?",
    "Do you think people will travel more or less in the future? Why?",
    "How has technology changed the way people shop?",
-   "Why do some people prefer to repair things rather than replace them?"
+   "Why do some people prefer to repair things rather than replace them?",
+   "What are the benefits of organising social events for students?",
+   "Do you think online events can replace face-to-face ones? Why or why not?"
   ]
  }
 }
