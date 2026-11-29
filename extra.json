@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updated": "2026-11-22",
+ "version": 5,
+ "updated": "2026-11-29",
  "t_cw": [
   {
    "q": "Complete the word:\nThe new policy will aff___ all first-year students.",
@@ -219,6 +219,66 @@
     "uiring",
     "uirement",
     "uire"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe university has a strict pol___ on plagiarism.",
+   "o": [
+    "icy",
+    "ite",
+    "ish",
+    "ice"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nShe was too nervous to resp___ to the interviewer's question.",
+   "o": [
+    "ond",
+    "onse",
+    "onsible",
+    "ect"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe new bridge will conn___ the two halves of the city.",
+   "o": [
+    "ect",
+    "ection",
+    "ecting",
+    "ector"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThousands of people attended the open-air conc___ in the park.",
+   "o": [
+    "ert",
+    "ept",
+    "ern",
+    "ise"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nWe had to post___ the trip because of the heavy snow.",
+   "o": [
+    "pone",
+    "er",
+    "age",
+    "al"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe guide gave us a brief introd___ to the history of the castle.",
+   "o": [
+    "uction",
+    "uce",
+    "uced",
+    "ucing"
    ],
    "tk": "complete"
   }
@@ -465,6 +525,72 @@
     "No, thank you, I've already had enough to eat."
    ],
    "fk": "disagree"
+  },
+  {
+   "audio": "Excuse me, do you have this jacket in a smaller size?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Let me check in the stockroom for you.",
+    "Yes, it's a very warm jacket.",
+    "No, I usually wear a medium.",
+    "The shop closes at six."
+   ],
+   "fk": "shopping"
+  },
+  {
+   "audio": "Hi, I don't think we've met. I'm in your statistics class.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Oh, nice to meet you! I'm Deniz.",
+    "Yes, I met him yesterday.",
+    "Statistics is on Monday mornings.",
+    "Fine, thanks. And you?"
+   ],
+   "fk": "greeting"
+  },
+  {
+   "audio": "I think the new study area is much better than the old one.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Absolutely, it's so much brighter and quieter.",
+    "Yes, it's the old one.",
+    "The study area closes at nine.",
+    "I'd better study for it."
+   ],
+   "fk": "agree"
+  },
+  {
+   "audio": "Guess what? The professor has cancelled the final exam.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Really? I can hardly believe it!",
+    "Yes, I'll guess.",
+    "The exam is in room four.",
+    "I passed it last year."
+   ],
+   "fk": "surprise"
+  },
+  {
+   "audio": "So, why do you want to work in our customer service team?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Because I enjoy helping people and solving problems.",
+    "Yes, I want to.",
+    "The team has ten people.",
+    "I'd like a coffee, please."
+   ],
+   "fk": "interview"
+  },
+  {
+   "audio": "I'm flying home for the holidays tomorrow.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Have a safe trip, and enjoy your break!",
+    "Congratulations on your new job!",
+    "I flew there yesterday.",
+    "The airport is quite far."
+   ],
+   "fk": "wishes"
   }
  ],
  "t_build": [
@@ -617,6 +743,46 @@
     "you the more confident become"
    ],
    "rk": "comparative"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"I wish ___.\"",
+   "o": [
+    "I had started revising earlier",
+    "had I started revising earlier",
+    "I started had revising earlier",
+    "I have started earlier revising"
+   ],
+   "rk": "wish"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"No sooner ___ than it started to rain.\"",
+   "o": [
+    "had we left the house",
+    "we had left the house",
+    "had left we the house",
+    "we left had the house"
+   ],
+   "rk": "no_sooner"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"You ___ you were coming; I would have cooked dinner.\"",
+   "o": [
+    "should have told me",
+    "should told have me",
+    "have should told me",
+    "should has told me"
+   ],
+   "rk": "modal_perfect"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"It was ___ the lost keys.\"",
+   "o": [
+    "my brother who found",
+    "who my brother found",
+    "my brother found who",
+    "found my brother who"
+   ],
+   "rk": "cleft"
   }
  ],
  "t_daily": [
@@ -823,6 +989,60 @@
      ],
      "infer",
      "I went last year and two hours was enough."
+    ]
+   ]
+  },
+  {
+   "t": "Notice: new kitchen cleaning rota",
+   "x": [
+    "From Monday 7 December, a new cleaning rota will be used in all shared kitchens in Cedar House. Each flat has been given one week per month when it is responsible for wiping the worktops, cleaning the hob and emptying the recycling bins. The full rota is on the board next to the lifts.",
+    "Please remember that the fridge is cleared every Sunday evening. Any food without a name label will be thrown away, so write your name and the date on everything you keep there.",
+    "Professional cleaners will still wash the floors twice a week, on Tuesdays and Fridays. If you notice a broken appliance, do not try to repair it yourself; report it through the Residence Office website instead. Questions about the rota can be sent to the hall manager, Ms Petrova."
+   ],
+   "q": [
+    [
+     "What is the main purpose of the notice?",
+     [
+      "To introduce a new cleaning schedule for shared kitchens",
+      "To announce that the kitchens will close for repairs",
+      "To advertise a job for professional cleaners",
+      "To invite residents to a cooking event"
+     ],
+     "purpose",
+     ""
+    ],
+    [
+     "What happens to food in the fridge that has no name label?",
+     [
+      "It is thrown away.",
+      "It is moved to the Residence Office.",
+      "It is given to the cleaners.",
+      "It is kept for one more week."
+     ],
+     "detail",
+     "Any food without a name label will be thrown away"
+    ],
+    [
+     "What should residents do if an appliance is broken?",
+     [
+      "Report it on the Residence Office website",
+      "Try to repair it themselves",
+      "Tell the professional cleaners",
+      "Write a note on the board next to the lifts"
+     ],
+     "detail",
+     "report it through the Residence Office website instead"
+    ],
+    [
+     "Which task is NOT the responsibility of the residents?",
+     [
+      "Washing the floors",
+      "Wiping the worktops",
+      "Cleaning the hob",
+      "Emptying the recycling bins"
+     ],
+     "not",
+     ""
     ]
    ]
   }
@@ -1087,6 +1307,71 @@
      "During a flood, the river can break through this strip and take the shorter route."
     ]
    ]
+  },
+  {
+   "t": "How Bats Find Their Way in the Dark",
+   "x": [
+    "Many bats hunt at night, when there is too little light to see insects clearly. Yet they can catch tiny moths in mid-air and fly through dark caves without hitting the walls. They manage this mainly through echolocation, a way of sensing the surroundings by means of sound.",
+    "A hunting bat produces a series of short, high-pitched calls, usually through its mouth, although some species use their nose. Most of these calls are far too high for human ears to detect. When the sound waves hit an object, part of them bounces back as an echo. By listening to these echoes, the bat can judge how far away the object is, how large it is and even which way it is moving. As it closes in on an insect, the bat calls more and more rapidly, which gives it increasingly precise information in the final moments of the chase.",
+    "Echolocation is not unique to bats. Dolphins and some whales use a similar system under water, and a few cave-dwelling birds produce clicking sounds to navigate in darkness. It is also a mistake to think that bats are blind. All bats can see, and many fruit-eating species, which mostly find their food by sight and smell, do not echolocate at all."
+   ],
+   "q": [
+    [
+     "What is the passage mainly about?",
+     [
+      "How bats use sound to sense their surroundings",
+      "Why bats prefer to live in caves",
+      "How moths escape from hunting bats",
+      "Why some animals are active at night"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "According to paragraph 2, what can a bat learn from an echo?",
+     [
+      "How far away an object is",
+      "What colour an insect is",
+      "How warm the air is",
+      "Whether other bats are nearby"
+     ],
+     "detail",
+     "the bat can judge how far away the object is, how large it is and even which way it is moving"
+    ],
+    [
+     "The word \"detect\" in paragraph 2 is closest in meaning to:",
+     [
+      "notice",
+      "produce",
+      "repeat",
+      "block"
+     ],
+     "vocab",
+     "Most of these calls are far too high for human ears to detect."
+    ],
+    [
+     "Why does a bat call more rapidly as it gets closer to an insect?",
+     [
+      "To get more precise information about its prey",
+      "To frighten the insect into stopping",
+      "To warn other bats to stay away",
+      "To save energy during the chase"
+     ],
+     "detail",
+     "which gives it increasingly precise information in the final moments of the chase"
+    ],
+    [
+     "What can be inferred about many fruit-eating bats from paragraph 3?",
+     [
+      "They do not depend on sound to find food.",
+      "They are unable to see.",
+      "They hunt moths in dark caves.",
+      "They make clicking sounds under water."
+     ],
+     "infer",
+     "many fruit-eating species, which mostly find their food by sight and smell, do not echolocate at all"
+    ]
+   ]
   }
  ],
  "t_conv": [
@@ -1323,6 +1608,65 @@
      "Then email me a short outline by next Tuesday."
     ]
    ]
+  },
+  {
+   "t": "Conversation: finding a summer internship",
+   "x": [
+    "Student: Hi, I made an appointment about summer internships. I'm in my second year of business studies.",
+    "Advisor: Welcome. Have you started looking yet?",
+    "Student: A little, but most of the deadlines seem to be in January or February. I thought I had until the spring.",
+    "Advisor: Many students think that. The bigger companies often choose their interns early, so it's best to apply over the winter break.",
+    "Student: OK. The trouble is, my CV only lists my part-time job at a café.",
+    "Advisor: That's still useful. It shows you can work in a team and deal with customers. We run a CV workshop every Thursday at four o'clock in room twelve. Why don't you bring a printed copy?",
+    "Student: I will. Should I write a different cover letter for each company?",
+    "Advisor: Definitely. Employers can tell when a letter has been copied. Mention something specific about each company."
+   ],
+   "q": [
+    [
+     "Why does the student visit the advisor?",
+     [
+      "To get help applying for a summer internship",
+      "To change to a different degree programme",
+      "To ask for a job at the careers office",
+      "To complain about a part-time job"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What surprised the student about internship deadlines?",
+     [
+      "They are earlier than expected.",
+      "They are all in the summer.",
+      "They have been cancelled this year.",
+      "They are only for final-year students."
+     ],
+     "gap",
+     "I thought I had until the spring."
+    ],
+    [
+     "Why does the advisor think the café job is useful?",
+     [
+      "It shows teamwork and customer skills.",
+      "It pays very well.",
+      "It is in the business sector.",
+      "It is close to the university."
+     ],
+     "gap",
+     "It shows you can work in a team and deal with customers."
+    ],
+    [
+     "When is the CV workshop held?",
+     [
+      "Thursdays at 4:00",
+      "Thursdays at 12:00",
+      "Tuesdays at 4:00",
+      "Fridays at 2:00"
+     ],
+     "gap",
+     "We run a CV workshop every Thursday at four o'clock in room twelve."
+    ]
+   ]
   }
  ],
  "t_ann": [
@@ -1495,6 +1839,49 @@
      ],
      "gap",
      "it will reopen at seven on Friday morning"
+    ]
+   ]
+  },
+  {
+   "t": "Announcement: outdoor film night",
+   "x": [
+    "Hello everyone, this is a message from the Student Union. This Saturday evening, we're holding our first outdoor film night on the lawn behind the main library. The film starts at half past seven, but the gates open an hour earlier.",
+    "Entry is free, but places are limited to two hundred people, so please reserve a ticket on the Student Union app before Friday at midnight.",
+    "Seats are not provided, so bring a blanket or a cushion. Hot drinks will be on sale for one euro fifty. If it rains, the event will move to the Great Hall."
+   ],
+   "q": [
+    [
+     "What time do the gates open?",
+     [
+      "6:30",
+      "7:30",
+      "7:00",
+      "8:30"
+     ],
+     "gap",
+     "The film starts at half past seven, but the gates open an hour earlier."
+    ],
+    [
+     "What must students do before Friday at midnight?",
+     [
+      "Reserve a ticket on the app",
+      "Pay a small entry fee",
+      "Bring a blanket to the Great Hall",
+      "Register at the library desk"
+     ],
+     "gap",
+     "please reserve a ticket on the Student Union app before Friday at midnight"
+    ],
+    [
+     "What will happen if it rains?",
+     [
+      "The event will move to the Great Hall.",
+      "The event will be cancelled.",
+      "The film will start later.",
+      "Free blankets will be given out."
+     ],
+     "gap",
+     "If it rains, the event will move to the Great Hall."
     ]
    ]
   }
@@ -1713,6 +2100,60 @@
      ],
      "gap",
      "The Baltic Sea has fairly low levels of salt because many rivers flow into it and evaporation is limited."
+    ]
+   ]
+  },
+  {
+   "t": "Academic talk: why bread rises",
+   "x": [
+    "Most of us eat bread almost every day, but few people stop to ask why a heavy lump of dough turns into a light, soft loaf. Today I'd like to explain the science behind it. The key ingredient is yeast, which is actually a tiny living fungus.",
+    "When yeast is mixed with flour and water, it feeds on sugars in the dough. As it does this, it produces carbon dioxide gas and a small amount of alcohol. The gas forms bubbles, and these bubbles make the dough expand. Bakers usually leave the dough in a warm place, because yeast works slowly when it is cold.",
+    "But the gas would simply escape if nothing held it in. That's the job of gluten, a network of proteins that forms when wheat flour is mixed with water and kneaded. Gluten is stretchy, so it traps the bubbles like tiny balloons. In the oven, the heat makes the gas expand even more, then kills the yeast and sets the structure of the loaf. This is why bread made with flour that contains little gluten, such as rice flour, usually stays flatter."
+   ],
+   "q": [
+    [
+     "What is the talk mainly about?",
+     [
+      "How yeast and gluten make bread rise",
+      "How to choose the best flour for cakes",
+      "Why bread goes stale quickly",
+      "The history of bread in Europe"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What does yeast produce when it feeds on sugars?",
+     [
+      "Carbon dioxide and a little alcohol",
+      "Oxygen and water",
+      "Protein and salt",
+      "Sugar and steam"
+     ],
+     "gap",
+     "it produces carbon dioxide gas and a small amount of alcohol"
+    ],
+    [
+     "Why do bakers leave dough in a warm place?",
+     [
+      "Yeast works slowly in the cold.",
+      "Warm dough is easier to cut.",
+      "Heat removes the alcohol.",
+      "Gluten melts at low temperatures."
+     ],
+     "gap",
+     "because yeast works slowly when it is cold"
+    ],
+    [
+     "What is the role of gluten?",
+     [
+      "It traps the gas bubbles.",
+      "It feeds the yeast.",
+      "It gives bread its colour.",
+      "It makes the dough sweeter."
+     ],
+     "gap",
+     "Gluten is stretchy, so it traps the bubbles like tiny balloons."
     ]
    ]
   }
@@ -2010,6 +2451,82 @@
      "the red ink used to cancel the stamps was hard to see on black and could be removed"
     ]
    ]
+  },
+  {
+   "t": "The Zip: A Slow Success",
+   "x": [
+    "A. Today the zip is so common that it is hard to imagine clothes or bags without it. However, it took several decades for the invention to become popular. In 1893, an American engineer named Whitcomb Judson patented a device he called a \"clasp locker\", which was intended to fasten shoes and boots. It used a series of hooks and eyes that were pulled together by a slider, but it often came open unexpectedly and sold poorly.",
+    "B. The breakthrough came from Gideon Sundback, a Swedish-born engineer who worked for Judson's company. In 1913, he introduced a much more reliable design in which rows of small metal teeth locked into each other. He also built a machine that could produce the new fastener in large quantities. Even so, demand grew slowly. At first, it was used mainly on money belts and tobacco pouches, not on clothing.",
+    "C. The name \"zipper\" appeared in 1923, when the B. F. Goodrich company used it for a new type of rubber boot fastened in this way. The word imitated the sound that the fastener made when it was opened or closed. Clothing manufacturers were slower to accept the idea. It was not until the 1930s, when the zip began to appear on children's clothes and men's trousers, that it became an everyday item."
+   ],
+   "q": [
+    [
+     "Judson's clasp locker was originally designed for footwear.",
+     [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "tfng",
+     "which was intended to fasten shoes and boots",
+     true
+    ],
+    [
+     "Judson's clasp locker was a commercial success.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "it often came open unexpectedly and sold poorly",
+     true
+    ],
+    [
+     "Sundback moved to the United States as a child.",
+     [
+      "Not Given",
+      "True",
+      "False"
+     ],
+     "tfng",
+     "(The text says Sundback was Swedish-born but does not say when he moved to the United States.)",
+     true
+    ],
+    [
+     "Sundback's fastener was first used mainly on clothing.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "At first, it was used mainly on money belts and tobacco pouches, not on clothing.",
+     true
+    ],
+    [
+     "Which heading best fits paragraph B?",
+     [
+      "A more reliable design and a way to mass-produce it",
+      "An early invention that often failed",
+      "How the fastener got its name",
+      "The zip enters everyday fashion"
+     ],
+     "heading",
+     "In 1913, he introduced a much more reliable design in which rows of small metal teeth locked into each other."
+    ],
+    [
+     "Where was the name \"zipper\" first used?",
+     [
+      "On a rubber boot made by B. F. Goodrich",
+      "On Sundback's first machine",
+      "On a money belt sold by Judson",
+      "On a children's coat in the 1930s"
+     ],
+     "detail",
+     "the B. F. Goodrich company used it for a new type of rubber boot fastened in this way"
+    ]
+   ]
   }
  ],
  "i_l1": [
@@ -2289,6 +2806,79 @@
      "oh seven seven, four one eight, two nine five three"
     ]
    ]
+  },
+  {
+   "t": "Part 1: hiring a bicycle for the weekend",
+   "x": [
+    "Man: Good morning, City Cycle Hire. How can I help?",
+    "Woman: Hi. I'd like to hire a bike for this weekend, please.",
+    "Man: Of course. We have city bikes at twelve pounds a day, or electric bikes at twenty-five pounds a day.",
+    "Woman: A city bike is fine. I'll need it for Saturday and Sunday.",
+    "Man: So that's two days, twenty-four pounds in total. You'll also need to leave a deposit of fifty pounds, which we return when you bring the bike back.",
+    "Woman: That's fine. Do you provide helmets?",
+    "Man: Yes, they're free. Could I have your name, please?",
+    "Woman: Yes, it's Hannah Vidal. That's V, I, D, A, L.",
+    "Man: Thank you. And what time will you collect the bike on Saturday?",
+    "Woman: At about a quarter to nine, if you're open then.",
+    "Man: We open at half past eight, so that's no problem. Please bring some photo ID with you."
+   ],
+   "q": [
+    [
+     "How much does a city bike cost per day?",
+     [
+      "£12",
+      "£20",
+      "£25",
+      "£24"
+     ],
+     "gap",
+     "We have city bikes at twelve pounds a day"
+    ],
+    [
+     "How much is the deposit?",
+     [
+      "£50",
+      "£15",
+      "£24",
+      "£55"
+     ],
+     "gap",
+     "You'll also need to leave a deposit of fifty pounds"
+    ],
+    [
+     "What is the woman's surname?",
+     [
+      "Vidal",
+      "Vidall",
+      "Fidal",
+      "Videl"
+     ],
+     "gap",
+     "That's V, I, D, A, L."
+    ],
+    [
+     "What time will the woman collect the bike?",
+     [
+      "8:45",
+      "8:30",
+      "9:15",
+      "9:45"
+     ],
+     "gap",
+     "At about a quarter to nine"
+    ],
+    [
+     "What must the woman bring with her?",
+     [
+      "Photo ID",
+      "A helmet",
+      "Her bank card",
+      "A printed booking"
+     ],
+     "gap",
+     "Please bring some photo ID with you."
+    ]
+   ]
   }
  ],
  "i_l4": [
@@ -2559,6 +3149,74 @@
      "It used the rapid vibrations of a crystal to keep time."
     ]
    ]
+  },
+  {
+   "t": "Part 4: the history of the magnetic compass",
+   "x": [
+    "Today's lecture looks at one of the most important tools in the history of travel: the magnetic compass.",
+    "The compass works because the Earth behaves like a giant magnet. A magnetised needle that is free to turn will line up with the Earth's magnetic field and point roughly north and south.",
+    "The earliest compasses were made in China. People there noticed that a naturally magnetic stone called lodestone always settled in the same direction. At first, these devices were not used for travel, but mainly for planning the layout of buildings.",
+    "By the early twelfth century, Chinese sailors were using magnetised needles to find their way at sea, especially on cloudy days when they could not see the sun or the stars. Before the end of that century, the compass was also being described in European writings.",
+    "One problem is that magnetic north is not exactly the same as geographic north, the direction of the North Pole. The difference between them changes from place to place, so sailors had to learn to correct their readings.",
+    "In the early twentieth century, large ships began to use the gyrocompass, which relies on a fast-spinning wheel instead of magnetism. Even so, a simple magnetic compass is still carried on most ships today as a backup."
+   ],
+   "q": [
+    [
+     "Why does a magnetised needle point north and south?",
+     [
+      "It lines up with the Earth's magnetic field.",
+      "It is pulled by the sun.",
+      "It is heavier at one end.",
+      "It follows the direction of the wind."
+     ],
+     "gap",
+     "A magnetised needle that is free to turn will line up with the Earth's magnetic field"
+    ],
+    [
+     "What were the earliest Chinese compasses mainly used for?",
+     [
+      "Planning the layout of buildings",
+      "Finding the way at sea",
+      "Measuring the time",
+      "Predicting the weather"
+     ],
+     "gap",
+     "but mainly for planning the layout of buildings"
+    ],
+    [
+     "When were Chinese sailors using compasses at sea?",
+     [
+      "By the early 12th century",
+      "By the 2nd century",
+      "By the late 15th century",
+      "By the early 20th century"
+     ],
+     "gap",
+     "By the early twelfth century, Chinese sailors were using magnetised needles to find their way at sea"
+    ],
+    [
+     "Why did sailors need to correct their compass readings?",
+     [
+      "Magnetic north differs from geographic north.",
+      "The needles often broke at sea.",
+      "Compasses did not work on cloudy days.",
+      "The stars gave different directions."
+     ],
+     "gap",
+     "magnetic north is not exactly the same as geographic north"
+    ],
+    [
+     "What does a gyrocompass rely on?",
+     [
+      "A fast-spinning wheel",
+      "A piece of lodestone",
+      "The position of the stars",
+      "A magnetised needle"
+     ],
+     "gap",
+     "which relies on a fast-spinning wheel instead of magnetism"
+    ]
+   ]
   }
  ],
  "speak": {
@@ -2570,7 +3228,9 @@
    "The campus café will close early on Friday afternoon.",
    "Please make sure your name is written on the first page of your report.",
    "The chemistry lab has moved to the third floor.",
-   "You can renew your student card online or at the front desk."
+   "You can renew your student card online or at the front desk.",
+   "The computer lab will be closed for cleaning on Monday morning.",
+   "Please hand in your signed form at the international office."
   ],
   "toefl_interview": [
    "What is the most useful thing you have learned outside the classroom?",
@@ -2580,7 +3240,9 @@
    "Tell me about a teacher who had a strong influence on you.",
    "Do you think it is better to study alone or in a group? Explain your answer.",
    "How do you usually prepare for an important presentation?",
-   "Do you think all university students should spend a term abroad? Why or why not?"
+   "Do you think all university students should spend a term abroad? Why or why not?",
+   "What is one thing you would change about your daily routine? Why?",
+   "Do you think it is important for students to join clubs or societies? Explain your answer."
   ],
   "ielts_p1": [
    "Do you prefer studying in the morning or at night?",
@@ -2590,13 +3252,16 @@
    "Do you like reading books? What kind of books do you read?",
    "How do you usually spend your weekends?",
    "What kind of music do you like listening to?",
-   "Is there a park or green space near your home?"
+   "Is there a park or green space near your home?",
+   "Do you prefer hot weather or cold weather?",
+   "What do you usually have for breakfast?"
   ],
   "ielts_p2": [
    "Describe a time when you helped someone.\nYou should say:\n• who you helped\n• what the situation was\n• how you helped them\nand explain how you felt about it.",
    "Describe a place you visited that you would like to go back to.\nYou should say:\n• where it was\n• when you went there\n• what you did there\nand explain why you would like to return.",
    "Describe a useful object that you use every day.\nYou should say:\n• what it is\n• when you got it\n• how often you use it\nand explain why it is useful to you.",
-   "Describe an event you enjoyed at your school or university.\nYou should say:\n• what the event was\n• who was there\n• what you did during it\nand explain why you enjoyed it."
+   "Describe an event you enjoyed at your school or university.\nYou should say:\n• what the event was\n• who was there\n• what you did during it\nand explain why you enjoyed it.",
+   "Describe a piece of good news you received.\nYou should say:\n• what the news was\n• how you heard about it\n• who you shared it with\nand explain why it was important to you."
   ],
   "ielts_p3": [
    "Why do some people find it hard to ask for help?",
@@ -2606,7 +3271,9 @@
    "How has technology changed the way people shop?",
    "Why do some people prefer to repair things rather than replace them?",
    "What are the benefits of organising social events for students?",
-   "Do you think online events can replace face-to-face ones? Why or why not?"
+   "Do you think online events can replace face-to-face ones? Why or why not?",
+   "Why do some people prefer to get news from social media rather than newspapers?",
+   "Do you think people today spend enough time outdoors? Why or why not?"
   ]
  }
 }
