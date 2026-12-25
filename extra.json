@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updated": "2026-11-29",
+ "version": 6,
+ "updated": "2026-12-25",
  "t_cw": [
   {
    "q": "Complete the word:\nThe new policy will aff___ all first-year students.",
@@ -279,6 +279,66 @@
     "uce",
     "uced",
     "ucing"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nShe has a lot of experi___ in working with young children.",
+   "o": [
+    "ence",
+    "ment",
+    "enced",
+    "encing"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe train was delayed, so we arrived late for our appoint___.",
+   "o": [
+    "ment",
+    "ed",
+    "ing",
+    "s"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nIt is important to keep a bal___ between work and free time.",
+   "o": [
+    "ance",
+    "anced",
+    "ancing",
+    "l"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nOur team is responsible for organ___ the welcome week events.",
+   "o": [
+    "izing",
+    "ize",
+    "ized",
+    "ization"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe weather forecast predi___ heavy rain for tomorrow afternoon.",
+   "o": [
+    "cts",
+    "ction",
+    "ctable",
+    "cting"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nHe was very disapp___ when the concert was cancelled.",
+   "o": [
+    "ointed",
+    "ointing",
+    "oint",
+    "ointment"
    ],
    "tk": "complete"
   }
@@ -591,6 +651,72 @@
     "The airport is quite far."
    ],
    "fk": "wishes"
+  },
+  {
+   "audio": "Do you think the final exam will be difficult?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "It's hard to say, but it might be a bit challenging.",
+    "Yes, I took it yesterday at nine.",
+    "The exam room is on the second floor.",
+    "No, I didn't think about it."
+   ],
+   "fk": "hedge"
+  },
+  {
+   "audio": "Good afternoon. I'm here for the two o'clock appointment with Professor Lindqvist.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Welcome. Please take a seat, and I'll let her know you've arrived.",
+    "She was born in Sweden, I think.",
+    "Two o'clock is too early for me.",
+    "I'm sorry, I don't have a watch."
+   ],
+   "fk": "formal"
+  },
+  {
+   "audio": "Could you explain the main point of your second slide again?",
+   "q": "You will hear a request. Choose the best response.",
+   "o": [
+    "Of course. It shows how our survey results changed over three years.",
+    "I made the slides on my laptop last night.",
+    "No, the second slide is my favourite.",
+    "Thanks, I'm glad you enjoyed the talk."
+   ],
+   "fk": "presenting"
+  },
+  {
+   "audio": "Do you mind if I borrow your charger for a few minutes?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Not at all, go ahead.",
+    "Yes, I'd love to come.",
+    "It charges very quickly.",
+    "No, I didn't borrow it."
+   ],
+   "fk": "permission"
+  },
+  {
+   "audio": "I can never remember the new words I learn. Do you have any tips?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Try writing them on cards and reviewing them every day.",
+    "I learned a lot of new words yesterday.",
+    "Yes, I remember you from class.",
+    "The dictionary is on the top shelf."
+   ],
+   "fk": "advice"
+  },
+  {
+   "audio": "Excuse me, I ordered a vegetarian pizza, but this one has chicken on it.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "I'm so sorry about that. I'll bring you the right one straight away.",
+    "Chicken is our most popular topping.",
+    "Would you like to see the dessert menu?",
+    "Yes, I'm a vegetarian too."
+   ],
+   "fk": "complaint"
   }
  ],
  "t_build": [
@@ -783,6 +909,46 @@
     "found my brother who"
    ],
    "rk": "cleft"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"The castle ___ over eight hundred years old.\"",
+   "o": [
+    "is said to be",
+    "said is to be",
+    "is saying to be",
+    "to be is said"
+   ],
+   "rk": "passive_report"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"The tutor suggested ___ the reading before class.\"",
+   "o": [
+    "that we finish",
+    "we that finish",
+    "that finish we",
+    "finish that we"
+   ],
+   "rk": "subjunctive"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"He talked about the city ___ there for years.\"",
+   "o": [
+    "as if he had lived",
+    "as he if had lived",
+    "if as he had lived",
+    "as if had he lived"
+   ],
+   "rk": "as_if"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"___, she went straight to bed.\"",
+   "o": [
+    "Feeling very tired",
+    "Very feeling tired",
+    "Tired feeling very",
+    "Feeling tired very"
+   ],
+   "rk": "participle"
   }
  ],
  "t_daily": [
@@ -1043,6 +1209,61 @@
      ],
      "not",
      ""
+    ]
+   ]
+  },
+  {
+   "t": "Email: volunteers needed for Open Day",
+   "x": [
+    "From: Student Ambassador Team\nTo: All second- and third-year students\nSubject: Volunteers needed for Open Day",
+    "Hi everyone, our spring Open Day takes place on Saturday 6 March, and we are looking for thirty student volunteers to help welcome visitors. Volunteers will give campus tours, answer questions at the information stands and help parents find their way around.",
+    "The day runs from 9:00 to 16:00, with a one-hour lunch break. All volunteers will receive a free lunch, a university T-shirt and a certificate that can be added to your CV. You must attend a short training session on Wednesday 3 March at 17:30 in Lecture Theatre B.",
+    "To sign up, please complete the online form on the Student Ambassador page by Friday 26 February. Places are limited, so early applications are recommended.\nBest wishes,\nLaura Mendes, Open Day Coordinator"
+   ],
+   "q": [
+    [
+     "What is the main purpose of the email?",
+     [
+      "To ask students to help at a university event",
+      "To invite parents to visit the campus",
+      "To announce a change to the lunch break",
+      "To advertise a paid job for third-year students"
+     ],
+     "purpose",
+     ""
+    ],
+    [
+     "Which of these will volunteers receive?",
+     [
+      "A certificate for their CV",
+      "A cash payment",
+      "Free travel to the campus",
+      "Extra course credits"
+     ],
+     "detail",
+     "a certificate that can be added to your CV"
+    ],
+    [
+     "When is the training session?",
+     [
+      "Wednesday 3 March at 17:30",
+      "Saturday 6 March at 9:00",
+      "Friday 26 February at 17:30",
+      "Wednesday 3 March at 16:00"
+     ],
+     "detail",
+     "You must attend a short training session on Wednesday 3 March at 17:30 in Lecture Theatre B."
+    ],
+    [
+     "What can be inferred about the volunteer places?",
+     [
+      "Not everyone who applies may be chosen.",
+      "Only third-year students can apply.",
+      "Most places have already been taken.",
+      "Volunteers can choose their own working hours."
+     ],
+     "infer",
+     "Places are limited, so early applications are recommended."
     ]
    ]
   }
@@ -1372,6 +1593,71 @@
      "many fruit-eating species, which mostly find their food by sight and smell, do not echolocate at all"
     ]
    ]
+  },
+  {
+   "t": "How Penguins Stay Warm",
+   "x": [
+    "Penguins live in some of the coldest places on Earth, yet they manage to keep their bodies warm even when the air temperature falls far below zero. Their first defence is their feathers. Unlike many birds, penguins have short, stiff feathers that overlap tightly, like the tiles on a roof. Beneath them is a layer of soft down that traps warm air close to the skin. Penguins also spread oil from a gland near the tail over their feathers, which helps keep water out.",
+    "Under the skin, a thick layer of fat provides further insulation and also acts as an energy store when food is scarce. Penguins have a clever way of protecting their feet, too. In their legs, the arteries carrying warm blood from the heart run very close to the veins bringing cold blood back from the feet. Heat passes from one to the other, so the blood returning to the body is warmed, and little heat is lost through the feet.",
+    "Behaviour is just as important as anatomy. Emperor penguins, which breed during the Antarctic winter, gather in large groups called huddles. Birds on the outside slowly move towards the centre while those in the middle move out, so that each penguin takes a turn in the warmest place. In this way, a whole colony can survive storms that a single bird might not."
+   ],
+   "q": [
+    [
+     "What is the passage mainly about?",
+     [
+      "The ways penguins protect themselves from the cold",
+      "Why penguins cannot fly",
+      "Where different kinds of penguins live",
+      "How penguins find food in winter"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "The word \"scarce\" in paragraph 2 is closest in meaning to",
+     [
+      "in short supply",
+      "frozen",
+      "expensive",
+      "dangerous"
+     ],
+     "vocab",
+     "acts as an energy store when food is scarce"
+    ],
+    [
+     "Why do penguins spread oil over their feathers?",
+     [
+      "To help keep water out",
+      "To make their feathers grow faster",
+      "To attract a partner",
+      "To stay cool in summer"
+     ],
+     "detail",
+     "which helps keep water out"
+    ],
+    [
+     "What can be inferred about the blood that reaches a penguin's feet?",
+     [
+      "It has already lost some of its heat.",
+      "It is warmer than the blood in the heart.",
+      "It does not pass near any veins.",
+      "It carries extra fat to the feet."
+     ],
+     "infer",
+     "Heat passes from one to the other, so the blood returning to the body is warmed"
+    ],
+    [
+     "Why do emperor penguins in a huddle keep changing position?",
+     [
+      "So that every bird gets a turn in the warmest place",
+      "So that they can watch for danger",
+      "So that the strongest birds stay in the middle",
+      "So that they can move towards the sea"
+     ],
+     "detail",
+     "so that each penguin takes a turn in the warmest place"
+    ]
+   ]
   }
  ],
  "t_conv": [
@@ -1667,6 +1953,66 @@
      "We run a CV workshop every Thursday at four o'clock in room twelve."
     ]
    ]
+  },
+  {
+   "t": "Conversation: asking for a deadline extension",
+   "x": [
+    "Student: Professor Hale, do you have a moment? It's about the essay for your history module.",
+    "Professor: Of course. It's due next Monday, isn't it?",
+    "Student: Yes. The problem is that I've been asked to represent the university at a debating competition in Vienna this weekend, so I'll be away from Thursday to Sunday.",
+    "Professor: Congratulations, that's quite an honour. How much of the essay have you written?",
+    "Student: About half. I've finished the research, but I still need to write the conclusion and check my references.",
+    "Professor: Well, the department allows extensions of up to one week for university events. You'll need to fill in the extension form and ask the debating coach to sign it.",
+    "Student: That's great. Where can I get the form?",
+    "Professor: It's on the department website, under Student Forms. Send it to me by Wednesday, and your new deadline will be the following Monday.",
+    "Student: Thank you so much. I'll do it tonight."
+   ],
+   "q": [
+    [
+     "Why does the student go to see the professor?",
+     [
+      "To ask for more time to finish an essay",
+      "To ask for help with research",
+      "To complain about a low grade",
+      "To invite the professor to a competition"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "Why will the student be away?",
+     [
+      "To take part in a debating competition",
+      "To visit family in Vienna",
+      "To attend a history conference",
+      "To do research in a library"
+     ],
+     "gap",
+     "I've been asked to represent the university at a debating competition in Vienna this weekend"
+    ],
+    [
+     "Who has to sign the extension form?",
+     [
+      "The debating coach",
+      "The head of department",
+      "The student's flatmate",
+      "The university librarian"
+     ],
+     "gap",
+     "ask the debating coach to sign it"
+    ],
+    [
+     "By when must the student send the form?",
+     [
+      "Wednesday",
+      "Thursday",
+      "Sunday",
+      "Monday"
+     ],
+     "gap",
+     "Send it to me by Wednesday"
+    ]
+   ]
   }
  ],
  "t_ann": [
@@ -1882,6 +2228,49 @@
      ],
      "gap",
      "If it rains, the event will move to the Great Hall."
+    ]
+   ]
+  },
+  {
+   "t": "Announcement: new campus shuttle timetable",
+   "x": [
+    "Good morning, everyone. This is an announcement from Campus Transport Services about the shuttle bus that runs between the main campus and the science park.",
+    "From Monday the eleventh of January, the shuttle will run every fifteen minutes instead of every twenty minutes during the busiest hours, from eight to ten in the morning and from four to six in the afternoon. At other times, it will continue to run every half hour. The last bus from the science park will now leave at ten past eleven at night, which is an hour later than before.",
+    "Please note that the bus stop outside the sports hall is closing because of building work. Passengers should use the temporary stop next to the main car park instead. The new timetable is available on the university app, and printed copies can be collected from the information desk in the Student Centre."
+   ],
+   "q": [
+    [
+     "What is the announcement mainly about?",
+     [
+      "Changes to the campus shuttle bus service",
+      "A new car park at the science park",
+      "Building work at the Student Centre",
+      "A new university app for students"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "How often will the shuttle run during the busiest hours?",
+     [
+      "Every 15 minutes",
+      "Every 20 minutes",
+      "Every 30 minutes",
+      "Every 10 minutes"
+     ],
+     "gap",
+     "the shuttle will run every fifteen minutes instead of every twenty minutes during the busiest hours"
+    ],
+    [
+     "Why is the bus stop outside the sports hall closing?",
+     [
+      "Because of building work",
+      "Because too few people use it",
+      "Because the road is being moved",
+      "Because the sports hall is closing"
+     ],
+     "gap",
+     "the bus stop outside the sports hall is closing because of building work"
     ]
    ]
   }
@@ -2154,6 +2543,60 @@
      ],
      "gap",
      "Gluten is stretchy, so it traps the bubbles like tiny balloons."
+    ]
+   ]
+  },
+  {
+   "t": "Academic talk: why we see lightning before we hear thunder",
+   "x": [
+    "Today I want to answer a question that many children ask during a storm: why do we see the flash of lightning before we hear the thunder? In fact, both are produced at the same moment. Lightning is a giant electrical spark, and it heats the air around it so quickly that the air expands violently. That sudden expansion creates the sound wave we call thunder.",
+    "The difference comes from speed. Light travels at about three hundred thousand kilometres per second, so the flash reaches our eyes almost instantly. Sound is much slower. In air, it travels at roughly three hundred and forty metres per second, which means it needs about three seconds to cover one kilometre.",
+    "This gives us a simple way to estimate how far away a storm is. When you see a flash, count the seconds until you hear the thunder, and then divide that number by three. The result is the distance in kilometres. For example, if you count nine seconds, the lightning was about three kilometres away. And if the gap between the flash and the thunder becomes shorter, the storm is coming closer."
+   ],
+   "q": [
+    [
+     "What is the talk mainly about?",
+     [
+      "Why the light from lightning reaches us before its sound",
+      "How to stay safe during a thunderstorm",
+      "Why storms happen more often in summer",
+      "How scientists measure electricity"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What causes thunder?",
+     [
+      "Air expanding suddenly after it is heated",
+      "Clouds hitting each other",
+      "Rain falling on the ground",
+      "Wind blowing through the clouds"
+     ],
+     "gap",
+     "it heats the air around it so quickly that the air expands violently"
+    ],
+    [
+     "If you count nine seconds between the flash and the thunder, how far away was the lightning?",
+     [
+      "About 3 km",
+      "About 9 km",
+      "About 27 km",
+      "About 1 km"
+     ],
+     "gap",
+     "if you count nine seconds, the lightning was about three kilometres away"
+    ],
+    [
+     "What does it mean if the gap between the flash and the thunder becomes shorter?",
+     [
+      "The storm is moving closer.",
+      "The storm is moving away.",
+      "The lightning is getting weaker.",
+      "Sound is travelling faster."
+     ],
+     "gap",
+     "if the gap between the flash and the thunder becomes shorter, the storm is coming closer"
     ]
    ]
   }
@@ -2527,6 +2970,82 @@
      "the B. F. Goodrich company used it for a new type of rubber boot fastened in this way"
     ]
    ]
+  },
+  {
+   "t": "The Lighthouse Through the Ages",
+   "x": [
+    "A. For thousands of years, sailors have depended on lights along the coast to warn them of danger and guide them into harbour. The most famous early example was the Pharos of Alexandria in Egypt, built in the third century BC on a small island at the entrance to the city's harbour. It was so impressive that it was counted among the Seven Wonders of the Ancient World, and in several languages the word for lighthouse still comes from its name.",
+    "B. For many centuries, lighthouses used open fires, and later candles or oil lamps, to produce their light. Much of this light was wasted, because it spread in every direction. In the 1820s, the French physicist Augustin Fresnel developed a new kind of lens made of many rings of glass. It collected the light from a single lamp and bent it into a powerful beam that could be seen from much further out at sea. His design was gradually adopted by lighthouses around the world.",
+    "C. Until the twentieth century, every lighthouse needed keepers who lived on site, often for months at a time, to keep the lamp burning and the glass clean. Electricity and automatic equipment slowly made this work unnecessary, and today most lighthouses operate without any staff. Although ships now rely mainly on satellite navigation, many lighthouses are still in use, and some old keepers' cottages have been turned into museums or holiday homes."
+   ],
+   "q": [
+    [
+     "The Pharos of Alexandria stood at the entrance to a harbour.",
+     [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "tfng",
+     "built in the third century BC on a small island at the entrance to the city's harbour",
+     true
+    ],
+    [
+     "Early lighthouse fires sent most of their light out towards the sea.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "Much of this light was wasted, because it spread in every direction.",
+     true
+    ],
+    [
+     "Fresnel's lens was more expensive to make than earlier lamps.",
+     [
+      "Not Given",
+      "True",
+      "False"
+     ],
+     "tfng",
+     "(The text does not mention the cost of Fresnel's lens.)",
+     true
+    ],
+    [
+     "Most lighthouses today are operated without people working in them.",
+     [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "tfng",
+     "today most lighthouses operate without any staff",
+     true
+    ],
+    [
+     "Which heading best fits paragraph B?",
+     [
+      "A better way to direct the light",
+      "A wonder of the ancient world",
+      "The end of the keeper's job",
+      "Why ships no longer need lighthouses"
+     ],
+     "heading",
+     "It collected the light from a single lamp and bent it into a powerful beam"
+    ],
+    [
+     "What did lighthouse keepers have to do?",
+     [
+      "Keep the lamp burning and the glass clean",
+      "Build new lenses for the lamp",
+      "Guide ships by radio",
+      "Show visitors around the museum"
+     ],
+     "detail",
+     "to keep the lamp burning and the glass clean"
+    ]
+   ]
   }
  ],
  "i_l1": [
@@ -2879,6 +3398,81 @@
      "Please bring some photo ID with you."
     ]
    ]
+  },
+  {
+   "t": "Part 1: booking a room for a birthday party",
+   "x": [
+    "Woman: Good afternoon, Riverside Kitchen. How can I help you?",
+    "Man: Hello. I'd like to book your private room for a birthday party, please.",
+    "Woman: Certainly. What date did you have in mind?",
+    "Man: Friday the nineteenth of March.",
+    "Woman: Let me check. Yes, that's available. How many guests will there be?",
+    "Man: Around eighteen, including me.",
+    "Woman: That's fine. The room holds up to twenty-five people. For groups, we offer a set menu at twenty-two pounds per person, and we ask for a deposit of forty pounds to confirm the booking.",
+    "Man: That sounds good. Can we bring our own birthday cake?",
+    "Woman: Yes, of course. There's no extra charge for that. Can I take your name, please?",
+    "Man: It's Daniel Okafor. That's O, K, A, F, O, R.",
+    "Woman: Thank you, Mr Okafor. And what time would you like to arrive?",
+    "Man: Half past seven, please.",
+    "Woman: Lovely. I'll send you a confirmation email today."
+   ],
+   "q": [
+    [
+     "What date is the party?",
+     [
+      "19 March",
+      "9 March",
+      "29 March",
+      "19 May"
+     ],
+     "gap",
+     "Friday the nineteenth of March."
+    ],
+    [
+     "How many guests does the man expect?",
+     [
+      "18",
+      "25",
+      "20",
+      "80"
+     ],
+     "gap",
+     "Around eighteen, including me."
+    ],
+    [
+     "How much does the set menu cost per person?",
+     [
+      "£22",
+      "£40",
+      "£25",
+      "£12"
+     ],
+     "gap",
+     "we offer a set menu at twenty-two pounds per person"
+    ],
+    [
+     "What is the man's surname?",
+     [
+      "Okafor",
+      "Okafur",
+      "Ocafor",
+      "Okaford"
+     ],
+     "gap",
+     "That's O, K, A, F, O, R."
+    ],
+    [
+     "What time will the group arrive?",
+     [
+      "7:30",
+      "7:15",
+      "6:30",
+      "8:30"
+     ],
+     "gap",
+     "Half past seven, please."
+    ]
+   ]
   }
  ],
  "i_l4": [
@@ -3217,6 +3811,72 @@
      "which relies on a fast-spinning wheel instead of magnetism"
     ]
    ]
+  },
+  {
+   "t": "Part 4: the history of keeping food cold",
+   "x": [
+    "Good morning. In today's lecture, I'm going to look at how people kept food cold before the invention of the electric refrigerator, and how that invention changed daily life.",
+    "For centuries, wealthy families in cold countries stored winter ice in special buildings called ice houses. These were often built partly underground and packed with straw or sawdust, which slowed down melting. With good insulation, ice collected in winter could last until late summer.",
+    "In the early nineteenth century, a businessman from Boston called Frederic Tudor began shipping blocks of ice cut from frozen lakes to warm places such as the Caribbean. People laughed at the idea at first, but the ice trade grew into a large international business.",
+    "Mechanical refrigeration was developed during the nineteenth century, but early machines were large and were used mainly in breweries and meat-packing plants. It was only in the twentieth century that small electric refrigerators became affordable for ordinary households, and fresh food could be kept safely at home for much longer."
+   ],
+   "q": [
+    [
+     "What is the lecture mainly about?",
+     [
+      "How ways of keeping food cold developed over time",
+      "How to build an ice house",
+      "Why ice melts faster in warm countries",
+      "The life of a famous scientist"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What was used to slow down the melting of ice in ice houses?",
+     [
+      "Straw or sawdust",
+      "Salt and water",
+      "Metal boxes",
+      "Wet cloth"
+     ],
+     "gap",
+     "packed with straw or sawdust, which slowed down melting"
+    ],
+    [
+     "Where did Frederic Tudor send ice?",
+     [
+      "To warm places such as the Caribbean",
+      "To cold countries in northern Europe",
+      "To breweries in Boston",
+      "To farms near frozen lakes"
+     ],
+     "gap",
+     "to warm places such as the Caribbean"
+    ],
+    [
+     "How did people first react to Tudor's idea?",
+     [
+      "They laughed at it.",
+      "They copied it immediately.",
+      "They were afraid of it.",
+      "They paid him to stop."
+     ],
+     "gap",
+     "People laughed at the idea at first"
+    ],
+    [
+     "Where were early refrigeration machines mainly used?",
+     [
+      "In breweries and meat-packing plants",
+      "In ordinary homes",
+      "On ships to the Caribbean",
+      "In hospitals and schools"
+     ],
+     "gap",
+     "were used mainly in breweries and meat-packing plants"
+    ]
+   ]
   }
  ],
  "speak": {
@@ -3230,7 +3890,9 @@
    "The chemistry lab has moved to the third floor.",
    "You can renew your student card online or at the front desk.",
    "The computer lab will be closed for cleaning on Monday morning.",
-   "Please hand in your signed form at the international office."
+   "Please hand in your signed form at the international office.",
+   "The deadline for course registration has been moved to next Thursday.",
+   "Please switch off your phone before the lecture begins."
   ],
   "toefl_interview": [
    "What is the most useful thing you have learned outside the classroom?",
@@ -3242,7 +3904,9 @@
    "How do you usually prepare for an important presentation?",
    "Do you think all university students should spend a term abroad? Why or why not?",
    "What is one thing you would change about your daily routine? Why?",
-   "Do you think it is important for students to join clubs or societies? Explain your answer."
+   "Do you think it is important for students to join clubs or societies? Explain your answer.",
+   "What is one goal you would like to achieve before you graduate? Explain why it is important to you.",
+   "Some people like to plan every detail of a trip, while others prefer to decide things as they go. Which do you prefer and why?"
   ],
   "ielts_p1": [
    "Do you prefer studying in the morning or at night?",
@@ -3254,14 +3918,17 @@
    "What kind of music do you like listening to?",
    "Is there a park or green space near your home?",
    "Do you prefer hot weather or cold weather?",
-   "What do you usually have for breakfast?"
+   "What do you usually have for breakfast?",
+   "Do you like taking photos? Why or why not?",
+   "How often do you visit your relatives?"
   ],
   "ielts_p2": [
    "Describe a time when you helped someone.\nYou should say:\n• who you helped\n• what the situation was\n• how you helped them\nand explain how you felt about it.",
    "Describe a place you visited that you would like to go back to.\nYou should say:\n• where it was\n• when you went there\n• what you did there\nand explain why you would like to return.",
    "Describe a useful object that you use every day.\nYou should say:\n• what it is\n• when you got it\n• how often you use it\nand explain why it is useful to you.",
    "Describe an event you enjoyed at your school or university.\nYou should say:\n• what the event was\n• who was there\n• what you did during it\nand explain why you enjoyed it.",
-   "Describe a piece of good news you received.\nYou should say:\n• what the news was\n• how you heard about it\n• who you shared it with\nand explain why it was important to you."
+   "Describe a piece of good news you received.\nYou should say:\n• what the news was\n• how you heard about it\n• who you shared it with\nand explain why it was important to you.",
+   "Describe a time when you learned something new outside school.\nYou should say:\n• what you learned\n• where you learned it\n• who helped you\nand explain how this new knowledge or skill has been useful to you."
   ],
   "ielts_p3": [
    "Why do some people find it hard to ask for help?",
@@ -3273,7 +3940,9 @@
    "What are the benefits of organising social events for students?",
    "Do you think online events can replace face-to-face ones? Why or why not?",
    "Why do some people prefer to get news from social media rather than newspapers?",
-   "Do you think people today spend enough time outdoors? Why or why not?"
+   "Do you think people today spend enough time outdoors? Why or why not?",
+   "Why do some people continue learning new skills after they finish their education?",
+   "Is it better to learn practical skills from a teacher or from online videos? Why?"
   ]
  }
 }
