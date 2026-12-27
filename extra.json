@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated": "2026-12-25",
+ "version": 7,
+ "updated": "2026-12-27",
  "t_cw": [
   {
    "q": "Complete the word:\nThe new policy will aff___ all first-year students.",
@@ -339,6 +339,66 @@
     "ointing",
     "oint",
     "ointment"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nSolar panels can help families to red___ their electricity bills.",
+   "o": [
+    "uce",
+    "uction",
+    "uced",
+    "ucing"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe instructions were so confu___ that nobody could follow them.",
+   "o": [
+    "sing",
+    "sed",
+    "sion",
+    "se"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThere is a clear relation___ between hot weather and ice cream sales.",
+   "o": [
+    "ship",
+    "al",
+    "s",
+    "ships"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nAfter months of training, she succ___ completed her first marathon.",
+   "o": [
+    "essfully",
+    "essful",
+    "ess",
+    "eeded"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe north and south of the country have very diff___ climates.",
+   "o": [
+    "erent",
+    "erence",
+    "erently",
+    "er"
+   ],
+   "tk": "complete"
+  },
+  {
+   "q": "Complete the word:\nThe company plans to hire twenty new emplo___ this spring.",
+   "o": [
+    "yees",
+    "yment",
+    "ying",
+    "yed"
    ],
    "tk": "complete"
   }
@@ -717,6 +777,72 @@
     "Yes, I'm a vegetarian too."
    ],
    "fk": "complaint"
+  },
+  {
+   "audio": "Excuse me, is there a cash machine near here?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Yes, there's one next to the post office.",
+    "I paid in cash yesterday.",
+    "The machine was quite expensive.",
+    "No, I've never been abroad."
+   ],
+   "fk": "directions"
+  },
+  {
+   "audio": "We're having a picnic by the lake on Sunday. Do you want to come?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "I'd love to, but I'm working that day.",
+    "The lake is two kilometres long.",
+    "Yes, I came here last Sunday.",
+    "They sell sandwiches in the café."
+   ],
+   "fk": "invitation"
+  },
+  {
+   "audio": "I'm afraid Mr Novak is out of the office. Would you like to leave a message?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Yes, please. Could you ask him to call me back?",
+    "No, he left his keys at home.",
+    "I got your message last night.",
+    "The office is on the second floor."
+   ],
+   "fk": "phone"
+  },
+  {
+   "audio": "I'm so sorry, I've just spilled coffee on your notes.",
+   "q": "You will hear a statement. Choose the best response.",
+   "o": [
+    "Don't worry, I've got another copy.",
+    "I'd like mine with milk, please.",
+    "Yes, the coffee here is excellent.",
+    "I usually take notes on my laptop."
+   ],
+   "fk": "apology"
+  },
+  {
+   "audio": "I bought this lamp here yesterday, but it doesn't work. Can I get a refund?",
+   "q": "You will hear a question. Choose the best response.",
+   "o": [
+    "Certainly. Do you have the receipt with you?",
+    "It would look lovely on your desk.",
+    "Yes, I work here every weekend.",
+    "The lamps are on the first floor, near the lift."
+   ],
+   "fk": "shopping"
+  },
+  {
+   "audio": "The next bus isn't for another forty minutes. Shall we walk instead?",
+   "q": "You will hear a suggestion. Choose the best response.",
+   "o": [
+    "Good idea. It's a lovely evening.",
+    "I caught the bus this morning.",
+    "The bus stop is opposite the bank.",
+    "No, I didn't walk there yesterday."
+   ],
+   "fk": "suggestion"
   }
  ],
  "t_build": [
@@ -949,6 +1075,46 @@
     "Feeling tired very"
    ],
    "rk": "participle"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"You won't pass the course ___.\"",
+   "o": [
+    "unless you submit the final project",
+    "unless submit you the final project",
+    "you unless submit the final project",
+    "unless you the final project submit"
+   ],
+   "rk": "unless"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"When we got to the cinema, the film ___.\"",
+   "o": [
+    "had already started without us",
+    "already without us had started",
+    "had without already started us",
+    "started had already without us"
+   ],
+   "rk": "past_perf"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"Our neighbour, ___, is moving to Canada.\"",
+   "o": [
+    "who works as a nurse",
+    "who as a nurse works",
+    "works who as a nurse",
+    "as a nurse who works"
+   ],
+   "rk": "rel_nondef"
+  },
+  {
+   "q": "Build a sentence: choose the correct word order.\n\"I haven't finished the report, and ___.\"",
+   "o": [
+    "neither has my partner",
+    "neither my partner has",
+    "my partner neither has",
+    "has neither my partner"
+   ],
+   "rk": "so_neither"
   }
  ],
  "t_daily": [
@@ -1264,6 +1430,60 @@
      ],
      "infer",
      "Places are limited, so early applications are recommended."
+    ]
+   ]
+  },
+  {
+   "t": "Advert: second-hand textbook sale",
+   "x": [
+    "Second-Hand Textbook Sale – Saturday 13 February. Don't pay full price for your course books! The Student Union is holding its second-hand textbook sale in the Main Hall from 10:00 to 15:00. Most books cost between €3 and €15, and there will be a special table where every novel is just €1.",
+    "Would you like to sell your own books? Bring them to the Student Union office between Monday 8 and Thursday 11 February. Write your name and the price you want on a piece of paper and put it inside each book. We will sell the books for you and keep 10% of the price, which goes to the student travel fund.",
+    "Please note that we cannot accept books with missing pages. Unsold books must be collected by Friday 19 February; after that date, they will be given to a local charity shop. Payment is by card only."
+   ],
+   "q": [
+    [
+     "What is the main purpose of the advert?",
+     [
+      "To tell students about an event where they can buy and sell used books",
+      "To announce the opening of a new campus bookshop",
+      "To ask students to return books to the library",
+      "To collect money for a charity shop"
+     ],
+     "purpose",
+     ""
+    ],
+    [
+     "What should students put inside each book they want to sell?",
+     [
+      "A paper with their name and price",
+      "A copy of their student card",
+      "The original receipt",
+      "A short review of the book"
+     ],
+     "detail",
+     "Write your name and the price you want on a piece of paper and put it inside each book."
+    ],
+    [
+     "What will happen to unsold books that are not collected by 19 February?",
+     [
+      "They will go to a charity shop.",
+      "They will be sold for €1 each.",
+      "They will be kept for the next sale.",
+      "They will be placed in the library."
+     ],
+     "detail",
+     "after that date, they will be given to a local charity shop"
+    ],
+    [
+     "What can be inferred about students who sell a book at the sale?",
+     [
+      "They will receive less than the full selling price.",
+      "They must stay in the Main Hall all day.",
+      "They will be paid in cash on the day.",
+      "They can only sell novels."
+     ],
+     "infer",
+     "We will sell the books for you and keep 10% of the price"
     ]
    ]
   }
@@ -1658,6 +1878,71 @@
      "so that each penguin takes a turn in the warmest place"
     ]
    ]
+  },
+  {
+   "t": "How Geckos Walk on Walls",
+   "x": [
+    "Geckos are small lizards that can run up a smooth wall and even hang from a ceiling by a single toe. For a long time, people wondered how they did it. Some suggested that their feet were sticky, while others thought they worked like the suction cups on a bathroom hook. However, a gecko's feet produce no glue, and they still grip in conditions where suction would fail.",
+    "The answer lies in the structure of the toes. Their undersides are covered with hundreds of thousands of microscopic hairs, and each hair divides into many even finer tips. These tips get so close to a surface that very weak forces of attraction appear between the molecules of the foot and those of the wall. A single tip holds almost nothing, but together, the enormous number of tips can support far more than the animal's weight.",
+    "Such a strong grip would be useless if the gecko could not let go. Fortunately, the hairs stick only when they are pulled at a certain angle. By curling its toes upwards, the gecko changes this angle and the foot peels away easily, rather like a strip of tape. The whole process takes a fraction of a second. Engineers have copied the idea to create reusable materials that stick firmly yet leave no marks behind."
+   ],
+   "q": [
+    [
+     "What is the passage mainly about?",
+     [
+      "How a gecko's feet hold on to surfaces and let go",
+      "Why geckos prefer living in houses",
+      "How geckos hunt for insects at night",
+      "Why glue is stronger than suction"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "Why does the author mention suction cups?",
+     [
+      "To introduce an explanation that turned out to be wrong",
+      "To describe a product made by engineers",
+      "To show how geckos drink water",
+      "To compare geckos with other lizards"
+     ],
+     "purpose",
+     "However, a gecko's feet produce no glue, and they still grip in conditions where suction would fail."
+    ],
+    [
+     "The word \"finer\" in paragraph 2 is closest in meaning to",
+     [
+      "thinner",
+      "better",
+      "stronger",
+      "healthier"
+     ],
+     "vocab",
+     "each hair divides into many even finer tips"
+    ],
+    [
+     "According to paragraph 2, why can the toes support the gecko's weight?",
+     [
+      "Because a huge number of tiny tips work together",
+      "Because each hair is extremely strong",
+      "Because the toes are covered with a sticky liquid",
+      "Because geckos weigh almost nothing"
+     ],
+     "detail",
+     "together, the enormous number of tips can support far more than the animal's weight"
+    ],
+    [
+     "How does a gecko free its foot from a surface?",
+     [
+      "By curling its toes upwards",
+      "By making its feet wet",
+      "By pushing harder against the wall",
+      "By shaking its leg from side to side"
+     ],
+     "detail",
+     "By curling its toes upwards, the gecko changes this angle and the foot peels away easily"
+    ]
+   ]
   }
  ],
  "t_conv": [
@@ -2013,6 +2298,67 @@
      "Send it to me by Wednesday"
     ]
    ]
+  },
+  {
+   "t": "Conversation: replacing a lost student card",
+   "x": [
+    "Student: Hello. I think I've lost my student card. I've looked everywhere, but I can't find it.",
+    "Assistant: Oh dear. When did you last use it?",
+    "Student: Yesterday evening, to get into the computer lab.",
+    "Assistant: All right. First, I'll block the old card so that nobody else can use it. A new one costs ten euros, and it will be ready tomorrow after two o'clock.",
+    "Student: Tomorrow? But I have an exam in the morning, and we have to show our cards at the door.",
+    "Assistant: Don't worry. I can print you a temporary pass now. It's valid for three days, but you'll need to show it together with your passport or another photo ID.",
+    "Student: Great, I've got my passport at home. And what if I find the old card?",
+    "Assistant: Just bring it back here so we can recycle it. Once it's blocked, it can't be used again.",
+    "Student: OK. Can I pay by card?",
+    "Assistant: Yes, of course. You can pay when you collect the new one."
+   ],
+   "q": [
+    [
+     "Why does the student speak to the assistant?",
+     [
+      "To report a missing card and get a new one",
+      "To ask for the date of an exam",
+      "To complain about the computer lab",
+      "To apply for a new passport"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "When did the student last use the card?",
+     [
+      "Yesterday evening",
+      "Yesterday morning",
+      "This morning",
+      "Three days ago"
+     ],
+     "gap",
+     "Yesterday evening, to get into the computer lab."
+    ],
+    [
+     "What must the student show together with the temporary pass?",
+     [
+      "A photo ID",
+      "A receipt for ten euros",
+      "The old student card",
+      "An exam timetable"
+     ],
+     "gap",
+     "you'll need to show it together with your passport or another photo ID"
+    ],
+    [
+     "What should the student do if the old card is found?",
+     [
+      "Bring it back to be recycled",
+      "Start using it again",
+      "Throw it away at home",
+      "Give it to the exam supervisor"
+     ],
+     "gap",
+     "Just bring it back here so we can recycle it."
+    ]
+   ]
   }
  ],
  "t_ann": [
@@ -2271,6 +2617,49 @@
      ],
      "gap",
      "the bus stop outside the sports hall is closing because of building work"
+    ]
+   ]
+  },
+  {
+   "t": "Announcement: campus tree-planting day",
+   "x": [
+    "Hello, everyone. The Gardening Society would like to invite all students and staff to our tree-planting day on Saturday the twentieth of March.",
+    "We are planning to plant one hundred and fifty young trees along the path between the lake and the student halls. We'll meet at ten in the morning outside the Biology building, and we expect to finish at about one o'clock. You don't need any experience, because our gardeners will show you exactly what to do. We'll provide the tools and gloves, but please wear strong shoes, as the ground may be muddy.",
+    "Afterwards, there will be free hot soup for all helpers in the Student Centre. If the weather is very bad, the event will be moved to the following Saturday. To take part, please add your name to the list on the society's web page by Wednesday the seventeenth."
+   ],
+   "q": [
+    [
+     "What is the main purpose of the announcement?",
+     [
+      "To invite people to help plant trees",
+      "To warn people about a muddy path",
+      "To advertise a gardening course",
+      "To announce that a building is moving"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What do participants need to bring or wear themselves?",
+     [
+      "Strong shoes",
+      "Gloves",
+      "Garden tools",
+      "Hot soup"
+     ],
+     "gap",
+     "please wear strong shoes, as the ground may be muddy"
+    ],
+    [
+     "What will happen if the weather is very bad?",
+     [
+      "The event will take place a week later.",
+      "The event will move indoors.",
+      "The event will start in the afternoon.",
+      "The event will be cancelled completely."
+     ],
+     "gap",
+     "If the weather is very bad, the event will be moved to the following Saturday."
     ]
    ]
   }
@@ -2597,6 +2986,60 @@
      ],
      "gap",
      "if the gap between the flash and the thunder becomes shorter, the storm is coming closer"
+    ]
+   ]
+  },
+  {
+   "t": "Academic talk: why ice floats",
+   "x": [
+    "Put an ice cube in a glass of water and it floats. We see this so often that it seems completely normal, but it is actually rather strange. Most substances become denser when they turn from liquid to solid, so the solid form sinks. Water does the opposite, and today I'd like to explain why.",
+    "The reason is the way water molecules arrange themselves. In liquid water, they move around and can pack quite closely together. When water freezes, however, the molecules lock into a regular pattern with a lot of empty space in it. As a result, water takes up about nine percent more space when it becomes ice. That's why a full glass bottle can break if you leave it in the freezer.",
+    "This unusual property is very important in nature. In winter, ice forms on the surface of a lake, not at the bottom. The ice then acts like a blanket and slows down the loss of heat from the water below. In a deep lake, the water near the bottom usually stays at about four degrees Celsius, so fish can survive there until spring."
+   ],
+   "q": [
+    [
+     "What is the talk mainly about?",
+     [
+      "Why ice is lighter than liquid water and why this matters",
+      "How to make ice cubes quickly",
+      "Why some lakes never freeze",
+      "How fish find food in winter"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "What happens to water molecules when water freezes?",
+     [
+      "They form a regular pattern with empty space.",
+      "They pack more closely together.",
+      "They begin to move faster.",
+      "They break into smaller parts."
+     ],
+     "gap",
+     "the molecules lock into a regular pattern with a lot of empty space in it"
+    ],
+    [
+     "Why can a full glass bottle break in the freezer?",
+     [
+      "Because water expands when it freezes",
+      "Because glass melts at low temperatures",
+      "Because cold air makes the bottle heavier",
+      "Because ice sinks to the bottom"
+     ],
+     "gap",
+     "water takes up about nine percent more space when it becomes ice"
+    ],
+    [
+     "How does ice on a lake help fish?",
+     [
+      "It keeps the water below from losing heat quickly.",
+      "It provides them with food.",
+      "It adds salt to the water.",
+      "It makes the lake deeper."
+     ],
+     "gap",
+     "The ice then acts like a blanket and slows down the loss of heat from the water below."
     ]
    ]
   }
@@ -3046,6 +3489,82 @@
      "to keep the lamp burning and the glass clean"
     ]
    ]
+  },
+  {
+   "t": "The Tin Can: Food That Lasts",
+   "x": [
+    "A. Before the nineteenth century, food was usually preserved by drying, salting or smoking it, methods that changed its taste considerably. In France, a cook and confectioner named Nicolas Appert spent years looking for something better. He put food into glass containers, sealed them tightly with cork and heated them in boiling water. The food stayed good for months. Appert published his method in 1810 and received a prize from the French government, although he could not explain why it worked. The scientific reason, that heat destroys tiny living organisms, only became clear decades later through the work of Louis Pasteur.",
+    "B. Glass, however, was heavy and broke easily. In the same year, a British merchant, Peter Durand, obtained a patent that included containers made of iron covered with a thin layer of tin. Within a few years, a factory in London was producing canned food. The work was slow, since every can had to be made by hand, and the products were at first too expensive for most families. Sailors and explorers, who spent long periods far from fresh supplies, were among the main users.",
+    "C. Strangely, nobody seems to have thought much about how to open the new containers. Early cans were thick and strong, and people often needed a hammer and chisel. Practical can openers appeared only in the 1850s, when cans were being made of thinner metal. By then, machines had also begun to speed up production, and canned food was slowly becoming an ordinary part of the kitchen cupboard."
+   ],
+   "q": [
+    [
+     "Appert understood the scientific reason why his method worked.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "although he could not explain why it worked",
+     true
+    ],
+    [
+     "Appert's method was used in French restaurants.",
+     [
+      "Not Given",
+      "True",
+      "False"
+     ],
+     "tfng",
+     "(The text does not mention restaurants.)",
+     true
+    ],
+    [
+     "The first canned foods cost more than most families could afford.",
+     [
+      "True",
+      "False",
+      "Not Given"
+     ],
+     "tfng",
+     "the products were at first too expensive for most families",
+     true
+    ],
+    [
+     "Can openers were invented at the same time as the first cans.",
+     [
+      "False",
+      "True",
+      "Not Given"
+     ],
+     "tfng",
+     "Practical can openers appeared only in the 1850s",
+     true
+    ],
+    [
+     "Which heading best fits paragraph C?",
+     [
+      "A container without an easy way in",
+      "A cook's search for a new method",
+      "Why metal replaced glass",
+      "The dangers of old kitchen tools"
+     ],
+     "heading",
+     "nobody seems to have thought much about how to open the new containers"
+    ],
+    [
+     "What was a disadvantage of glass containers?",
+     [
+      "They were heavy and easily broken.",
+      "They changed the taste of the food.",
+      "They could not be heated.",
+      "They had to be opened with a hammer."
+     ],
+     "detail",
+     "Glass, however, was heavy and broke easily."
+    ]
+   ]
   }
  ],
  "i_l1": [
@@ -3473,6 +3992,82 @@
      "Half past seven, please."
     ]
    ]
+  },
+  {
+   "t": "Part 1: reporting a bag left on a train",
+   "x": [
+    "Man: Good morning, Northern Rail lost property. How can I help you?",
+    "Woman: Hello. I left my bag on one of your trains, and I'm hoping someone has found it.",
+    "Man: I'm sorry to hear that. When were you travelling?",
+    "Woman: On Tuesday the ninth of February. I took the quarter past eight train to Leeds.",
+    "Man: Thank you. And what does the bag look like?",
+    "Woman: It's a small green backpack with a black zip.",
+    "Man: What was inside it?",
+    "Woman: A pair of glasses, an umbrella and a library book. Luckily, I had my phone in my pocket.",
+    "Man: Good. Can I take your surname, please?",
+    "Woman: It's Whitlam. That's W, H, I, T, L, A, M.",
+    "Man: And a phone number?",
+    "Woman: Yes, it's oh seven seven, four one three, eight two six.",
+    "Man: Thank you. Let me look. Yes, we have a bag like that here. You can collect it from our office at platform six. There's a charge of four pounds fifty, and we're open until seven in the evening.",
+    "Woman: That's wonderful. I'll come this afternoon."
+   ],
+   "q": [
+    [
+     "What time was the woman's train?",
+     [
+      "8:15",
+      "7:45",
+      "8:45",
+      "8:50"
+     ],
+     "gap",
+     "I took the quarter past eight train to Leeds."
+    ],
+    [
+     "What colour is the bag?",
+     [
+      "Green",
+      "Black",
+      "Grey",
+      "Blue"
+     ],
+     "gap",
+     "It's a small green backpack with a black zip."
+    ],
+    [
+     "What is the woman's surname?",
+     [
+      "Whitlam",
+      "Whitlem",
+      "Witlam",
+      "Whitman"
+     ],
+     "gap",
+     "That's W, H, I, T, L, A, M."
+    ],
+    [
+     "What is the woman's phone number?",
+     [
+      "077 413 826",
+      "077 431 826",
+      "077 413 862",
+      "070 413 826"
+     ],
+     "gap",
+     "it's oh seven seven, four one three, eight two six"
+    ],
+    [
+     "How much does the woman have to pay?",
+     [
+      "£4.50",
+      "£4.15",
+      "£5.40",
+      "£6.00"
+     ],
+     "gap",
+     "There's a charge of four pounds fifty"
+    ]
+   ]
   }
  ],
  "i_l4": [
@@ -3877,6 +4472,73 @@
      "were used mainly in breweries and meat-packing plants"
     ]
    ]
+  },
+  {
+   "t": "Part 4: the history of coffee",
+   "x": [
+    "In today's lecture, I'm going to trace the journey of coffee, from a wild plant to one of the most popular drinks in the world.",
+    "The type of coffee we drink most often, called arabica, comes originally from the highlands of Ethiopia. There is a well-known story about a goat herder who noticed that his goats became lively after eating the red berries, but this is probably just a legend. What we do know is that by the fifteenth century, people in Yemen were growing coffee and preparing it as a drink.",
+    "From there, it spread to other cities in the region. In the middle of the sixteenth century, coffee houses opened in Istanbul, and they quickly became places where people met to talk, play games and listen to stories.",
+    "Coffee reached Europe in the seventeenth century. In London, coffee houses were sometimes called penny universities, because for the price of a cup, which was one penny, customers could join in discussions and hear the latest news.",
+    "Today, coffee is grown in warm regions around the world. Brazil is the largest producer, and has been for more than a hundred and fifty years."
+   ],
+   "q": [
+    [
+     "What is the lecture mainly about?",
+     [
+      "How coffee spread from one region to the rest of the world",
+      "How to prepare coffee in different ways",
+      "Why coffee is more popular than tea",
+      "How modern coffee machines were invented"
+     ],
+     "main",
+     ""
+    ],
+    [
+     "Where does arabica coffee originally come from?",
+     [
+      "Ethiopia",
+      "Yemen",
+      "Brazil",
+      "Turkey"
+     ],
+     "gap",
+     "comes originally from the highlands of Ethiopia"
+    ],
+    [
+     "What does the speaker say about the story of the goat herder?",
+     [
+      "It is probably not true.",
+      "It was written in London.",
+      "It happened in the fifteenth century.",
+      "It was first told in Brazil."
+     ],
+     "gap",
+     "this is probably just a legend"
+    ],
+    [
+     "When did coffee houses open in Istanbul?",
+     [
+      "In the middle of the 16th century",
+      "At the start of the 15th century",
+      "At the end of the 17th century",
+      "In the middle of the 18th century"
+     ],
+     "gap",
+     "In the middle of the sixteenth century, coffee houses opened in Istanbul"
+    ],
+    [
+     "Why were London coffee houses called 'penny universities'?",
+     [
+      "People could take part in discussions for the price of a cup",
+      "Students could study there without paying",
+      "They were owned by a university",
+      "Professors gave exams there"
+     ],
+     "gap",
+     "for the price of a cup, which was one penny, customers could join in discussions and hear the latest news"
+    ]
+   ]
   }
  ],
  "speak": {
@@ -3892,7 +4554,9 @@
    "The computer lab will be closed for cleaning on Monday morning.",
    "Please hand in your signed form at the international office.",
    "The deadline for course registration has been moved to next Thursday.",
-   "Please switch off your phone before the lecture begins."
+   "Please switch off your phone before the lecture begins.",
+   "The art exhibition is on the second floor of the main building.",
+   "If you miss a class, please ask your tutor for the slides."
   ],
   "toefl_interview": [
    "What is the most useful thing you have learned outside the classroom?",
@@ -3906,7 +4570,9 @@
    "What is one thing you would change about your daily routine? Why?",
    "Do you think it is important for students to join clubs or societies? Explain your answer.",
    "What is one goal you would like to achieve before you graduate? Explain why it is important to you.",
-   "Some people like to plan every detail of a trip, while others prefer to decide things as they go. Which do you prefer and why?"
+   "Some people like to plan every detail of a trip, while others prefer to decide things as they go. Which do you prefer and why?",
+   "What kind of place helps you concentrate best when you study? Describe it.",
+   "Some people think universities should offer all their course books in digital form. Do you agree? Why or why not?"
   ],
   "ielts_p1": [
    "Do you prefer studying in the morning or at night?",
@@ -3920,7 +4586,9 @@
    "Do you prefer hot weather or cold weather?",
    "What do you usually have for breakfast?",
    "Do you like taking photos? Why or why not?",
-   "How often do you visit your relatives?"
+   "How often do you visit your relatives?",
+   "Do you often write things down by hand? Why or why not?",
+   "What do you like most about the area where you live?"
   ],
   "ielts_p2": [
    "Describe a time when you helped someone.\nYou should say:\n• who you helped\n• what the situation was\n• how you helped them\nand explain how you felt about it.",
@@ -3928,7 +4596,8 @@
    "Describe a useful object that you use every day.\nYou should say:\n• what it is\n• when you got it\n• how often you use it\nand explain why it is useful to you.",
    "Describe an event you enjoyed at your school or university.\nYou should say:\n• what the event was\n• who was there\n• what you did during it\nand explain why you enjoyed it.",
    "Describe a piece of good news you received.\nYou should say:\n• what the news was\n• how you heard about it\n• who you shared it with\nand explain why it was important to you.",
-   "Describe a time when you learned something new outside school.\nYou should say:\n• what you learned\n• where you learned it\n• who helped you\nand explain how this new knowledge or skill has been useful to you."
+   "Describe a time when you learned something new outside school.\nYou should say:\n• what you learned\n• where you learned it\n• who helped you\nand explain how this new knowledge or skill has been useful to you.",
+   "Describe a person who is good at explaining things.\nYou should say:\n• who this person is\n• how you know them\n• what they explain well\nand explain why you think they are good at it."
   ],
   "ielts_p3": [
    "Why do some people find it hard to ask for help?",
@@ -3942,7 +4611,9 @@
    "Why do some people prefer to get news from social media rather than newspapers?",
    "Do you think people today spend enough time outdoors? Why or why not?",
    "Why do some people continue learning new skills after they finish their education?",
-   "Is it better to learn practical skills from a teacher or from online videos? Why?"
+   "Is it better to learn practical skills from a teacher or from online videos? Why?",
+   "What qualities does a person need to be a good communicator?",
+   "Do you think people explain things better face to face or in writing? Why?"
   ]
  }
 }
